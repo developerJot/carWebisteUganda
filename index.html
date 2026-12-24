@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>Home | MotorPage</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,800;1,800&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --red: #e11d25;
+            --bg: #0b0b0d;
+            --card: #17171a;
+            --text: #fff;
+            --muted: #a5a5ad
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: Poppins, sans-serif;
+            padding-bottom: 110px
+        }
+
+        .title {
+            font-weight: 800;
+            font-style: italic;
+            font-size: 1.6rem;
+            margin-bottom: 1rem
+        }
+
+        .title span {
+            color: var(--red)
+        }
+
+        .btn-red {
+            background: var(--red);
+            color: var(--text);
+            border-radius: 50px;
+            font-weight: 600
+        }
+
+        .btn-red:hover {
+            background: var(--red);
+            color: var(--text);
+            filter: brightness(1.15)
+        }
+
+        .box {
+            background: var(--card);
+            border-radius: 14px;
+            height: 100%
+        }
+    </style>
+</head>
+
+<body>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- ========== BOTTOM NAV ========== -->
+    <style>
+        .bottom-nav {
+            position: fixed;
+            left: 50%;
+            transform: translateX(-50%);
+            bottom: calc(10px + env(safe-area-inset-bottom));
+            width: min(480px, calc(100% - 20px));
+            z-index: 1030;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 8px 6px;
+            border-radius: 30px;
+            background: color-mix(in srgb, var(--card) 82%, transparent);
+            backdrop-filter: blur(16px);
+            border: 1px solid color-mix(in srgb, var(--text) 14%, transparent);
+            box-shadow: 0 10px 30px #000a
+        }
+
+        .bottom-nav a {
+            position: relative;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2px;
+            color: var(--muted);
+            text-decoration: none;
+            font-size: .65rem;
+            transition: .2s
+        }
+
+        .bottom-nav .ico {
+            display: grid;
+            place-items: center;
+            width: 44px;
+            height: 32px;
+            border-radius: 20px;
+            font-size: 1.25rem;
+            transition: .2s
+        }
+
+        .bottom-nav a:hover,
+        .bottom-nav a.active {
+            color: var(--text)
+        }
+
+        .bottom-nav a.active .ico {
+            background: var(--red)
+        }
+
+        .bottom-nav a:active .ico {
+            transform: scale(.82)
+        }
+
+        .bottom-nav .main .ico {
+            width: 54px;
+            height: 54px;
+            margin-top: -30px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, var(--red), #ff8a00);
+            color: var(--text);
+            border: 4px solid var(--bg)
+        }
+
+        .bottom-nav .ring {
+            width: 32px;
+            padding: 2px;
+            border-radius: 50%;
+            background: conic-gradient(#ffb400, var(--red), #c13584, #ffb400)
+        }
+
+        .bottom-nav .ring img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--card)
+        }
+
+        .bottom-nav b {
+            position: absolute;
+            top: -4px;
+            left: calc(50% + 8px);
+            background: var(--red);
+            color: var(--text);
+            border: 2px solid var(--card);
+            border-radius: 20px;
+            padding: 0 6px
+        }
+    </style>
+    <nav class="bottom-nav">
+        <a href="index.html" class="active" aria-current="page"><span class="ico"><i
+                    class="fa-solid fa-house"></i></span>Home</a>
+        <a href="about.html"><span class="ico"><i class="fa-solid fa-circle-info"></i></span>About</a>
+        <a href="products.html" class="main"><span class="ico"><i
+                    class="fa-solid fa-bag-shopping"></i></span>Products</a>
+        <a href="cart.html"><span class="ico"><i class="fa-solid fa-cart-shopping"></i></span>Cart<b
+                id="cartCount">0</b></a>
+        <a href="profile.html"><span class="ico ring"><img src="https://randomuser.me/api/portraits/men/11.jpg"
+                    alt=""></span>Profile</a>
+    </nav>
+    <script>
+        function cartItems() { try { return JSON.parse(localStorage.getItem('cart')) || [] } catch (e) { return [] } }
+        function updateCount() { document.getElementById('cartCount').textContent = cartItems().length }
+        updateCount();
+    </script>
+
+    <!-- ========== HERO ========== -->
+    <style>
+        .hero .carousel-item {
+            height: 520px;
+            background-size: cover;
+            background-position: center
+        }
+
+        .hero .container {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start
+        }
+
+        .hero .btn {
+            margin-bottom: .5rem
+        }
+
+        .hero h1 {
+            font-size: clamp(2.3rem, 6vw, 4rem);
+            font-weight: 800;
+            font-style: italic
+        }
+
+        .hero h1 span,
+        .hero .tag {
+            color: var(--red)
+        }
+    </style>
+    <section class="hero carousel slide" id="hero" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-wiki="Pickup_truck"
+                data-shade="linear-gradient(90deg,#000c 30%,transparent)">
+                <div class="container">
+                    <p class="tag">Drive better. Live better.</p>
+                    <h1>Premium Auto<br><span>Marketplace</span></h1>
+                    <p class="lead">Cars, Vans, Trucks, Accessories, Parts and More, all in one place!</p><a
+                        href="products.html" class="btn btn-red px-4 me-2">Shop Now</a><a href="#categories"
+                        class="btn btn-outline-light rounded-pill px-4">Explore Categories</a>
+                </div>
+            </div>
+            <div class="carousel-item" data-wiki="Sports_car" data-shade="linear-gradient(90deg,#000c 30%,transparent)">
+                <div class="container">
+                    <p class="tag">Drive better. Live better.</p>
+                    <h1>Premium Auto<br><span>Marketplace</span></h1>
+                    <p class="lead">Cars, Vans, Trucks, Accessories, Parts and More, all in one place!</p><a
+                        href="products.html" class="btn btn-red px-4 me-2">Shop Now</a><a href="#categories"
+                        class="btn btn-outline-light rounded-pill px-4">Explore Categories</a>
+                </div>
+            </div>
+            <div class="carousel-item" data-wiki="Sport_utility_vehicle"
+                data-shade="linear-gradient(90deg,#000c 30%,transparent)">
+                <div class="container">
+                    <p class="tag">Drive better. Live better.</p>
+                    <h1>Premium Auto<br><span>Marketplace</span></h1>
+                    <p class="lead">Cars, Vans, Trucks, Accessories, Parts and More, all in one place!</p><a
+                        href="products.html" class="btn btn-red px-4 me-2">Shop Now</a><a href="#categories"
+                        class="btn btn-outline-light rounded-pill px-4">Explore Categories</a>
+                </div>
+            </div>
+        </div>
+        <div class="carousel-indicators"><button data-bs-target="#hero" data-bs-slide-to="0"
+                class="active"></button><button data-bs-target="#hero" data-bs-slide-to="1"></button><button
+                data-bs-target="#hero" data-bs-slide-to="2"></button></div>
+    </section>
+    <script>
+        new bootstrap.Carousel('#hero', { interval: 4000, ride: 'carousel' });
+    </script>
+
+    <!-- ========== CATEGORIES ========== -->
+    <style>
+        .cat {
+            display: block;
+            text-align: center;
+            color: var(--text);
+            text-decoration: none;
+            padding: 10px;
+            border: 1px solid #fff2
+        }
+
+        .cat img {
+            width: 100%;
+            aspect-ratio: 3/2;
+            object-fit: cover;
+            border-radius: 10px
+        }
+
+        .cat:hover {
+            border-color: var(--red);
+            color: var(--text)
+        }
+    </style>
+    <section class="container my-4" id="categories">
+        <div class="row g-2 row-cols-2 row-cols-md-4 row-cols-lg-7" style="justify-content:center">
+            <div class="col" style="flex:1 0 140px"><a class="box cat" href="products.html"><img src=""
+                        data-wiki="Sports_car" alt="Cars"><b>Cars</b><br><small>Shop Now</small></a></div>
+            <div class="col" style="flex:1 0 140px"><a class="box cat" href="products.html"><img src="" data-wiki="Van"
+                        alt="Vans"><b>Vans</b><br><small>Shop Now</small></a></div>
+            <div class="col" style="flex:1 0 140px"><a class="box cat" href="products.html"><img src=""
+                        data-wiki="Truck" alt="Trucks"><b>Trucks</b><br><small>Shop Now</small></a></div>
+            <div class="col" style="flex:1 0 140px"><a class="box cat" href="products.html"><img src=""
+                        data-wiki="Steering_wheel" alt="Accessories"><b>Accessories</b><br><small>Shop Now</small></a>
+            </div>
+            <div class="col" style="flex:1 0 140px"><a class="box cat" href="products.html"><img src=""
+                        data-wiki="Disc_brake" alt="Parts"><b>Parts</b><br><small>Shop Now</small></a></div>
+            <div class="col" style="flex:1 0 140px"><a class="box cat" href="products.html"><img src=""
+                        data-wiki="Handshake" alt="Private Seller"><b>Private Seller</b><br><small>Shop Now</small></a>
+            </div>
+            <div class="col" style="flex:1 0 140px"><a class="box cat" href="products.html"><img src=""
+                        data-wiki="Auto_mechanic" alt="Services"><b>Services</b><br><small>Shop Now</small></a></div>
+        </div>
+    </section>
+
+    <!-- ========== FEATURED PRODUCTS ========== -->
+    <style>
+        .prod {
+            background: var(--text);
+            color: var(--bg);
+            overflow: hidden;
+            position: relative
+        }
+
+        .prod img {
+            width: 100%;
+            aspect-ratio: 5/4;
+            object-fit: cover
+        }
+
+        .prod .heart {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            border: 0;
+            border-radius: 50%;
+            width: 34px;
+            height: 34px
+        }
+
+        .prod .heart.on {
+            color: var(--red)
+        }
+
+        .stars {
+            color: #ffb400
+        }
+    </style>
+    <section class="container my-4">
+        <div class="d-flex justify-content-between align-items-center">
+            <h2 class="title">Featured <span>Products</span></h2><a href="products.html"
+                class="btn btn-red btn-sm px-3">View All</a>
+        </div>
+        <div class="row g-3 row-cols-2 row-cols-md-3 row-cols-lg-5">
+            <div class="col">
+                <div class="box prod"><button class="heart" aria-label="Wishlist"><i
+                            class="fa-solid fa-heart"></i></button><img src="" data-wiki="Smartphone"
+                        alt="Universal Car Phone Holder">
+                    <div class="p-2">
+                        <h6 class="fw-bold">Universal Car Phone Holder</h6><small><i class="fa-solid fa-star stars"></i>
+                            4.8</small>
+                        <p class="mb-2"><b>₹999</b> <del class="small">₹1,499</del></p><button
+                            class="btn btn-red btn-sm w-100 add" data-name="Universal Car Phone Holder"
+                            data-price="999">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="box prod"><button class="heart" aria-label="Wishlist"><i
+                            class="fa-solid fa-heart"></i></button><img src="" data-wiki="Vehicle_mat"
+                        alt="Premium Car Floor Mats">
+                    <div class="p-2">
+                        <h6 class="fw-bold">Premium Car Floor Mats</h6><small><i class="fa-solid fa-star stars"></i>
+                            4.7</small>
+                        <p class="mb-2"><b>₹1,499</b> <del class="small">₹2,199</del></p><button
+                            class="btn btn-red btn-sm w-100 add" data-name="Premium Car Floor Mats"
+                            data-price="1499">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="box prod"><button class="heart" aria-label="Wishlist"><i
+                            class="fa-solid fa-heart"></i></button><img src="" data-wiki="Headlamp"
+                        alt="LED Headlight Bulbs">
+                    <div class="p-2">
+                        <h6 class="fw-bold">LED Headlight Bulbs</h6><small><i class="fa-solid fa-star stars"></i>
+                            4.8</small>
+                        <p class="mb-2"><b>₹2,499</b> <del class="small">₹3,499</del></p><button
+                            class="btn btn-red btn-sm w-100 add" data-name="LED Headlight Bulbs" data-price="2499">Add
+                            to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="box prod"><button class="heart" aria-label="Wishlist"><i
+                            class="fa-solid fa-heart"></i></button><img src="" data-wiki="Tarpaulin" alt="Truck Cover">
+                    <div class="p-2">
+                        <h6 class="fw-bold">Truck Cover</h6><small><i class="fa-solid fa-star stars"></i> 4.7</small>
+                        <p class="mb-2"><b>₹3,499</b> <del class="small">₹4,999</del></p><button
+                            class="btn btn-red btn-sm w-100 add" data-name="Truck Cover" data-price="3499">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="box prod"><button class="heart" aria-label="Wishlist"><i
+                            class="fa-solid fa-heart"></i></button><img src="" data-wiki="Dashcam" alt="Car DVR Camera">
+                    <div class="p-2">
+                        <h6 class="fw-bold">Car DVR Camera</h6><small><i class="fa-solid fa-star stars"></i> 4.6</small>
+                        <p class="mb-2"><b>₹2,199</b> <del class="small">₹2,999</del></p><button
+                            class="btn btn-red btn-sm w-100 add" data-name="Car DVR Camera" data-price="2199">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script>
+        $('.heart').on('click', function () { $(this).toggleClass('on') });
+        $('.add').on('click', function () { const c = cartItems(); c.push({ name: $(this).data('name'), price: $(this).data('price') }); try { localStorage.setItem('cart', JSON.stringify(c)) } catch (e) { } updateCount(); $(this).text('Added') });
+    </script>
+
+    <!-- ========== BANNERS ========== -->
+    <style>
+        .banner {
+            min-height: 200px;
+            padding: 25px;
+            border-radius: 14px;
+            background-size: cover;
+            background-position: center
+        }
+    </style>
+    <section class="container my-4">
+        <div class="row g-3">
+            <div class="col-md-6">
+                <div class="banner" data-wiki="Car" data-shade="linear-gradient(90deg,#000d 40%,transparent)">
+                    <h3 class="fw-bold fst-italic">Upgrade Your Ride<br>with Premium Accessories</h3>
+                    <p>Style, comfort and performance</p><a href="products.html" class="btn btn-light rounded-pill">Shop
+                        Accessories</a>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="banner" data-wiki="Dump_truck" data-shade="linear-gradient(90deg,#000d 40%,transparent)">
+                    <h3 class="fw-bold fst-italic">Power Your Business<br>with Reliable Trucks</h3>
+                    <p>Strong, durable, ready for work</p><a href="products.html"
+                        class="btn btn-light rounded-pill">Shop Trucks</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== BRANDS ========== -->
+    <style>
+        .brands {
+            display: flex;
+            gap: 16px;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            scrollbar-width: none
+        }
+
+        .brands img {
+            width: 110px;
+            height: 70px;
+            padding: 8px 22px;
+            filter: invert(1)
+        }
+
+        .arrow {
+            background: none;
+            border: 0;
+            color: var(--text);
+            font-size: 1.4rem
+        }
+    </style>
+    <section class="container my-4">
+        <h2 class="title">Our Trusted <span>Brands</span></h2>
+        <div class="d-flex"><button class="arrow" data-dir="-1" aria-label="Previous"><i
+                    class="fa-solid fa-chevron-left"></i></button>
+            <div class="brands flex-grow-1"><img src="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/ram.svg"
+                    alt="RAM"><img src="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/ford.svg" alt="Ford"><img
+                    src="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/toyota.svg" alt="Toyota"><img
+                    src="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/chevrolet.svg" alt="Chevrolet"><img
+                    src="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/bmw.svg" alt="BMW"><img
+                    src="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/mercedes.svg" alt="Mercedes"><img
+                    src="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/honda.svg" alt="Honda"><img
+                    src="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/nissan.svg" alt="Nissan"></div><button
+                class="arrow" data-dir="1" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+    </section>
+    <script>
+        $('.arrow').on('click', function () { document.querySelector('.brands').scrollLeft += $(this).data('dir') * 260 });
+    </script>
+
+    <!-- ========== WHY CHOOSE ========== -->
+    <style>
+        .why {
+            text-align: center;
+            padding: 18px 8px;
+            border: 1px solid #fff2
+        }
+
+        .why i {
+            font-size: 2rem;
+            margin-bottom: 8px
+        }
+
+        .offer {
+            background: linear-gradient(120deg, var(--red), var(--card));
+            padding: 20px
+        }
+    </style>
+    <section class="container my-4">
+        <h2 class="title">Why Choose <span>MotorPage?</span></h2>
+        <div class="row g-2">
+            <div class="col-6 col-md-4 col-lg">
+                <div class="box why"><i class="fa-solid fa-shield-halved"></i>
+                    <div>Trusted and Verified Sellers</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg">
+                <div class="box why"><i class="fa-solid fa-truck-fast"></i>
+                    <div>Fast and Reliable Shipping</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg">
+                <div class="box why"><i class="fa-solid fa-headset"></i>
+                    <div>24/7 Customer Support</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg">
+                <div class="box why"><i class="fa-solid fa-percent"></i>
+                    <div>Best Prices and Deals</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg">
+                <div class="box why"><i class="fa-solid fa-credit-card"></i>
+                    <div>Secure and Easy Payments</div>
+                </div>
+            </div>
+            <div class="col-12 col-lg-3">
+                <div class="box offer">
+                    <h4 class="fw-bold">Get 10% OFF</h4>
+                    <p>on your first order</p><a href="products.html" class="btn btn-light btn-sm rounded-pill">Shop
+                        Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <style>
+        .review {
+            display: flex;
+            gap: 12px;
+            padding: 15px
+        }
+
+        .review img {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            border: 2px solid var(--red)
+        }
+    </style>
+    <section class="container my-4">
+        <h2 class="title">What Our Customers <span>Say</span></h2>
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="box review"><img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rahul Sharma">
+                    <div>
+                        <p class="small mb-1">“Amazing platform! Found the perfect accessories for my truck.”</p>
+                        <small>Rahul Sharma</small><br><small class="stars">★★★★★</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="box review"><img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Amit Verma">
+                    <div>
+                        <p class="small mb-1">“Very easy to buy and super fast delivery!”</p><small>Amit
+                            Verma</small><br><small class="stars">★★★★★</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="box review"><img src="https://randomuser.me/api/portraits/men/52.jpg" alt="Sandeep Yadav">
+                    <div>
+                        <p class="small mb-1">“Best place for car and truck accessories.”</p><small>Sandeep
+                            Yadav</small><br><small class="stars">★★★★★</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== NEWSLETTER ========== -->
+    <style>
+        .news {
+            background: var(--red);
+            padding: 22px 0
+        }
+    </style>
+    <section class="news">
+        <div class="container row mx-auto align-items-center g-2">
+            <div class="col-md-6">
+                <h5><i class="fa-regular fa-envelope me-2"></i>Subscribe to Our Newsletter</h5><small>Get the latest
+                    deals, new arrivals and offers!</small>
+            </div>
+            <form class="col-md-6 input-group w-auto flex-grow-1" id="sub"><input type="email" class="form-control"
+                    placeholder="Enter your email address" required><button class="btn btn-dark">Subscribe</button>
+            </form>
+        </div>
+    </section>
+    <script>
+        $('#sub').on('submit', function (e) { e.preventDefault(); $(this).find('button').text('Subscribed'); this.reset() });
+    </script>
+
+    <!-- ========== FOOTER ========== -->
+    <style>
+        footer {
+            color: var(--muted);
+            font-size: .85rem;
+            padding-top: 30px
+        }
+
+        footer h6 {
+            color: var(--text)
+        }
+
+        footer p {
+            margin-bottom: 5px
+        }
+    </style>
+    <footer class="container">
+        <div class="row g-4">
+            <div class="col-md-3">
+                <h3 class="title">MOTOR<span>PAGE</span></h3>
+                <p>Your complete auto solution.</p>
+                <p class="fs-4"><i class="fa-brands fa-facebook me-2"></i><i class="fa-brands fa-instagram me-2"></i><i
+                        class="fa-brands fa-youtube me-2"></i><i class="fa-brands fa-whatsapp"></i></p>
+            </div>
+            <div class="col-6 col-md-2">
+                <h6>Quick Links</h6>
+                <p>Home</p>
+                <p>Shop</p>
+                <p>About Us</p>
+                <p>Contact Us</p>
+                <p>FAQs</p>
+            </div>
+            <div class="col-6 col-md-2">
+                <h6>Categories</h6>
+                <p>Cars</p>
+                <p>Vans</p>
+                <p>Trucks</p>
+                <p>Accessories</p>
+                <p>Parts</p>
+            </div>
+            <div class="col-6 col-md-2">
+                <h6>Services</h6>
+                <p>Car Service</p>
+                <p>Truck Service</p>
+                <p>Maintenance</p>
+                <p>Repair</p>
+                <p>Support</p>
+            </div>
+            <div class="col-6 col-md-3">
+                <h6>Contact Us</h6>
+                <p><i class="fa-solid fa-phone me-2"></i>+91 9501170951</p>
+                <p><i class="fa-solid fa-envelope me-2"></i>developer.jot@gmail.com</p>
+                <p><i class="fa-solid fa-location-dot me-2"></i>India</p>
+            </div>
+        </div>
+        <hr>
+        <p>© 2026 MotorPage. All Rights Reserved.</p>
+    </footer>
+
+
+    <!-- ========== IMAGES ========== -->
+    <script>
+        function backup(name) {
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400"><rect width="600" height="400" fill="#2a2a30"/><text x="300" y="210" fill="#fff" font-size="40" font-family="sans-serif" text-anchor="middle">${name}</text></svg>`;
+            return 'data:image/svg+xml,' + encodeURIComponent(svg);
+        }
+        function setImage(el, url) {
+            if (el.tagName === 'IMG') el.src = url;
+            else el.style.backgroundImage = `${el.dataset.shade},url("${url}")`;
+        }
+        document.querySelectorAll('[data-wiki]').forEach(async el => {
+            const name = el.dataset.wiki.replaceAll('_', ' ');
+            setImage(el, backup(name));
+            try {
+                const r = await fetch('https://en.wikipedia.org/api/rest_v1/page/summary/' + el.dataset.wiki);
+                const d = await r.json();
+                const big = el.closest('.hero,.banner') || el.classList.contains('banner');
+                const url = (big && d.originalimage) ? d.originalimage.source : d.thumbnail.source;
+                const test = new Image();
+                test.onload = () => setImage(el, url);
+                test.src = url;
+            } catch (e) { }
+        });
+    </script>
+
+</body>
+
+</html>
