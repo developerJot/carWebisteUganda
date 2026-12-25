@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motor Page | Premium Auto Marketplace</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="./assets/style.css">
+
+
+</head>
+
+<body>
+
+    <div class="topbar">
+        <div
+            class="container-fluid px-3 px-xl-5 d-flex flex-wrap justify-content-center justify-content-md-between gap-2">
+            <div class="d-flex flex-wrap gap-4">
+                <span><i class="fa-solid fa-truck-fast me-2"></i>Free Shipping All Over India</span>
+                <a href="tel:+919501170951" class="sep"><i class="fa-solid fa-phone me-2"></i>+91 9501170951</a>
+                <a href="mailto:developer.jot@gmail.com" class="sep d-none d-lg-inline"><i
+                        class="fa-solid fa-envelope me-2"></i>developer.jot@gmail.com</a>
+            </div>
+            <div class="social d-none d-md-block">Follow Us: <a href="#" aria-label="Facebook"><i
+                        class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i
+                        class="fa-brands fa-instagram"></i></a><a href="#" aria-label="YouTube"><i
+                        class="fa-brands fa-youtube"></i></a><a href="#" aria-label="WhatsApp"><i
+                        class="fa-brands fa-whatsapp"></i></a></div>
+        </div>
+    </div>
+
+    <header class="main-header sticky-top">
+        <nav class="navbar navbar-expand-xl navbar-dark p-0">
+            <div class="container-fluid px-3 px-xl-5">
+                <a class="navbar-brand logo" href="#"><img src="./assets/logo.jpg" alt="MOTOR PAGE"></a>
+
+                <div class="d-flex align-items-center gap-4 ms-auto order-xl-3">
+                    <a href="#" class="icon" aria-label="Account"><i class="fa-solid fa-user"></i></a>
+                    <!-- <a href="#" class="icon" aria-label="Cart"><i
+                            class="fa-solid fa-cart-shopping"></i><span>0</span></a> -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                        aria-controls="mainNav" aria-expanded="false" aria-label="Open menu"><i
+                            class="fa-solid fa-bars"></i></button>
+                </div>
+
+                <div class="collapse navbar-collapse order-xl-2" id="mainNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Cars</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item active" href="#">Sedan</a></li>
+                                <li><a class="dropdown-item" href="#">SUV</a></li>
+                                <li><a class="dropdown-item" href="#">Hatchback</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Vans</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Cargo vans</a></li>
+                                <li><a class="dropdown-item" href="#">Passenger vans</a></li>
+                                <li><a class="dropdown-item" href="#">Camper vans</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Accessories</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Interior</a></li>
+                                <li><a class="dropdown-item" href="#">Exterior</a></li>
+                                <li><a class="dropdown-item" href="#">Electronics</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Parts</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Engine</a></li>
+                                <li><a class="dropdown-item" href="#">Brakes</a></li>
+                                <li><a class="dropdown-item" href="#">Wheels and tyres</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Private Seller</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Sell your vehicle</a></li>
+                                <li><a class="dropdown-item" href="#">My listings</a></li>
+                                <li><a class="dropdown-item" href="#">Seller guide</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Services</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Car servicing</a></li>
+                                <li><a class="dropdown-item" href="#">Insurance</a></li>
+                                <li><a class="dropdown-item" href="#">Finance</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <form class="search my-2 my-xl-0 me-xl-4" role="search">
+                        <input type="search" placeholder="Search for products.." aria-label="Search for products">
+                        <button type="submit" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+
+
+    <!-- ========== PAGE CONTENT START ========== -->
+    <!-- car service banner : style -->
+    <style>
+        .car-service-banner {
+            position: relative;
+            display: flex;
+            align-items: center;
+            min-height: clamp(380px, 36vw, 620px);
+            padding: 40px 0;
+            overflow: hidden;
+            background: var(--black);
+        }
+
+        .car-service-image {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        /* same dark fade as the index.html hero */
+        .car-service-banner::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(90deg, var(--black) 8%, color-mix(in srgb, var(--black) 60%, transparent) 45%, transparent 75%);
+        }
+
+        .car-service-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .car-service-tagline {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+            color: var(--red);
+            font-size: clamp(16px, 1.5vw, 22px);
+            font-weight: 500;
+            font-style: italic;
+        }
+
+        .car-service-tagline::after {
+            content: "";
+            width: 90px;
+            height: 2px;
+            background: var(--red);
+        }
+
+        .car-service-title {
+            margin-bottom: 10px;
+            font-size: clamp(38px, 5vw, 80px);
+            font-weight: 900;
+            font-style: italic;
+            line-height: 1.02;
+        }
+
+        .car-service-title span {
+            display: block;
+            color: var(--red);
+        }
+
+        .car-service-text {
+            max-width: 26em;
+            margin-bottom: 26px;
+            font-size: clamp(15px, 1.6vw, 24px);
+            font-weight: 500;
+            font-style: italic;
+        }
+
+        @media (max-width: 767.98px) {
+            .car-service-banner {
+                min-height: 460px;
+                align-items: flex-end;
+            }
+
+            .car-service-banner::after {
+                background: linear-gradient(color-mix(in srgb, var(--black) 20%, transparent), var(--black));
+            }
+        }
+    </style>
+
+    <!-- car service banner : html -->
+    <section class="car-service-banner">
+        <img src="./assets/img/service/service-banner.png" class="car-service-image"
+            alt="Mechanic working on a car at MotorPage UG Auto Service Centre">
+
+        <div class="container-fluid px-3 px-xl-5 car-service-content">
+            <p class="car-service-tagline">Drive with Confidence</p>
+            <h1 class="car-service-title">Car Services <span>Centers</span></h1>
+            <p class="car-service-text">Find trusted and professional car services<br class="d-none d-md-inline">
+                across Uganda.</p>
+            <a href="#" class="btn btn-main">Find a Service Center <i class="fa-solid fa-arrow-right ms-2"></i></a>
+        </div>
+    </section>
+
+
+
+    <!-- car service list : style -->
+    <style>
+        .car-service-list-section {
+            padding: 18px 0;
+            background: var(--black);
+        }
+
+        .car-service-head {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 14px;
+        }
+
+        .car-service-head-icon {
+            font-size: 28px;
+        }
+
+        .car-service-heading {
+            margin: 0;
+            padding-left: 14px;
+            border-left: 2px solid var(--red);
+            font-size: clamp(18px, 1.8vw, 24px);
+            font-weight: 900;
+            font-style: italic;
+        }
+
+        .car-service-rule {
+            flex: 1;
+            max-width: 260px;
+            height: 2px;
+            background: linear-gradient(90deg, var(--red), transparent);
+        }
+
+        .car-service-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .car-service-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 10px;
+            border: 1px solid #2e2e35;
+            border-radius: 12px;
+            background: linear-gradient(160deg, var(--dark), #121215);
+            transition: border-color .2s, transform .2s;
+        }
+
+        .car-service-card:hover {
+            border-color: var(--red);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        .car-service-icon {
+            font-size: 36px;
+        }
+
+        .car-service-bottom {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-top: auto;
+        }
+
+        .car-service-name {
+            font-size: 13px;
+            font-weight: 700;
+            line-height: 1.25;
+            text-align: center;
+        }
+
+        .car-service-arrow {
+            display: grid;
+            place-items: center;
+            flex: 0 0 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: var(--red);
+            font-size: 10px;
+        }
+
+        @media (min-width: 768px) {
+            .car-service-grid {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .car-service-grid {
+                grid-template-columns: repeat(8, minmax(0, 1fr));
+            }
+        }
+    </style>
+
+    <!-- car service list : html -->
+    <section class="car-service-list-section">
+        <div class="container-fluid px-3 px-xl-4">
+            <div class="car-service-head">
+                <i class="fa-solid fa-car car-service-head-icon"></i>
+                <h2 class="car-service-heading">Our Services</h2>
+                <div class="car-service-rule"></div>
+            </div>
+
+            <div class="car-service-grid">
+                <a href="#" class="car-service-card">
+                    <i class="fa-solid fa-screwdriver-wrench car-service-icon"></i>
+                    <span class="car-service-bottom">
+                        <span class="car-service-name">Vehicle<br>Servicing</span>
+                        <span class="car-service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                    </span>
+                </a>
+                <a href="#" class="car-service-card">
+                    <i class="fa-solid fa-compact-disc car-service-icon"></i>
+                    <span class="car-service-bottom">
+                        <span class="car-service-name">Brake<br>Services</span>
+                        <span class="car-service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                    </span>
+                </a>
+                <a href="#" class="car-service-card">
+                    <i class="fa-solid fa-circle-dot car-service-icon"></i>
+                    <span class="car-service-bottom">
+                        <span class="car-service-name">Tyre Services<br>&amp; Sales</span>
+                        <span class="car-service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                    </span>
+                </a>
+                <a href="#" class="car-service-card">
+                    <i class="fa-solid fa-oil-can car-service-icon"></i>
+                    <span class="car-service-bottom">
+                        <span class="car-service-name">Oil Change<br>&amp; Lubrication</span>
+                        <span class="car-service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                    </span>
+                </a>
+                <a href="#" class="car-service-card">
+                    <i class="fa-solid fa-laptop-medical car-service-icon"></i>
+                    <span class="car-service-bottom">
+                        <span class="car-service-name">Engine<br>Diagnostics</span>
+                        <span class="car-service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                    </span>
+                </a>
+                <a href="#" class="car-service-card">
+                    <i class="fa-solid fa-car-battery car-service-icon"></i>
+                    <span class="car-service-bottom">
+                        <span class="car-service-name">Battery<br>Services</span>
+                        <span class="car-service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                    </span>
+                </a>
+                <a href="#" class="car-service-card">
+                    <i class="fa-solid fa-snowflake car-service-icon"></i>
+                    <span class="car-service-bottom">
+                        <span class="car-service-name">Car Air<br>Conditioning</span>
+                        <span class="car-service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                    </span>
+                </a>
+                <a href="#" class="car-service-card">
+                    <i class="fa-solid fa-spray-can car-service-icon"></i>
+                    <span class="car-service-bottom">
+                        <span class="car-service-name">Panel Beating<br>&amp; Spray Painting</span>
+                        <span class="car-service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- featured service centers : style -->
+    <style>
+        .car-service-featured {
+            padding: 18px 0 28px;
+            background: var(--black);
+        }
+
+        .car-service-star {
+            color: #ffb400;
+            font-size: 26px;
+        }
+
+        .car-service-all {
+            margin-left: auto;
+            white-space: nowrap;
+        }
+
+        .car-service-centers {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 14px;
+        }
+
+        .car-service-center {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            border: 1px solid #2e2e35;
+            border-radius: 12px;
+            background: var(--dark);
+            transition: border-color .2s;
+        }
+
+        .car-service-center:hover {
+            border-color: var(--red);
+        }
+
+        .car-service-photo {
+            width: 100%;
+            aspect-ratio: 2 / 1;
+            object-fit: cover;
+        }
+
+        .car-service-verified {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            padding: 4px 10px;
+            border-radius: 6px;
+            background: #12873d;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .car-service-body {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            gap: 8px;
+            padding: 12px;
+            font-size: 13px;
+        }
+
+        .car-service-center-name {
+            margin: 0;
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .car-service-rating {
+            color: #ffb400;
+        }
+
+        .car-service-rating span {
+            color: var(--grey);
+        }
+
+        .car-service-rating b {
+            margin-left: 4px;
+            color: var(--white);
+        }
+
+        .car-service-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 12px;
+            color: var(--grey);
+        }
+
+        .car-service-tags i {
+            margin-right: 4px;
+            color: var(--red);
+        }
+
+        .car-service-foot {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-top: auto;
+            padding-top: 10px;
+            border-top: 1px solid #2e2e35;
+        }
+
+        .car-service-foot .btn {
+            padding: 7px 14px;
+            font-size: 12px;
+        }
+
+        @media (min-width: 768px) {
+            .car-service-centers {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .car-service-centers {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            .car-service-featured .car-service-head {
+                flex-wrap: wrap;
+            }
+
+            .car-service-featured .car-service-rule {
+                display: none;
+            }
+        }
+    </style>
+
+    <!-- featured service centers : html -->
+    <!-- featured service centers : html -->
+    <section class="car-service-featured">
+        <div class="container-fluid px-3 px-xl-4">
+            <div class="car-service-head">
+                <i class="fa-solid fa-star car-service-star"></i>
+                <h2 class="car-service-heading">Featured Service Centers</h2>
+                <div class="car-service-rule"></div>
+                <a href="#" class="btn btn-main car-service-all">View All Service Centers <i
+                        class="fa-solid fa-arrow-right ms-1"></i></a>
+            </div>
+
+            <div class="car-service-centers">
+                <article class="car-service-center">
+                    <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600&q=70&auto=format&fit=crop"
+                        onerror="this.onerror=null;this.src='https://loremflickr.com/600/300/car,garage?lock=1'"
+                        class="car-service-photo" alt="AutoTech Service Centre">
+                    <span class="car-service-verified"><i class="fa-solid fa-circle-check me-1"></i>Verified</span>
+                    <div class="car-service-body">
+                        <h3 class="car-service-center-name">AutoTech Service Centre</h3>
+                        <div class="car-service-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star-half-stroke"></i>
+                            <b>4.8</b> <span>(125 reviews)</span>
+                        </div>
+                        <div><i class="fa-solid fa-location-dot me-2"></i>Kampala</div>
+                        <div class="car-service-tags">
+                            <span><i class="fa-solid fa-check"></i>Servicing</span>
+                            <span><i class="fa-solid fa-check"></i>Tyres</span>
+                            <span><i class="fa-solid fa-check"></i>Diagnostics</span>
+                        </div>
+                        <div class="car-service-foot">
+                            <a href="tel:+256772123456"><i class="fa-solid fa-phone me-2"></i>+256 772 123456</a>
+                            <a href="#" class="btn btn-main">Contact Centre</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="car-service-center">
+                    <img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=600&q=70&auto=format&fit=crop"
+                        onerror="this.onerror=null;this.src='https://loremflickr.com/600/300/car,workshop?lock=2'"
+                        class="car-service-photo" alt="Speedy Motors Garage">
+                    <span class="car-service-verified"><i class="fa-solid fa-circle-check me-1"></i>Verified</span>
+                    <div class="car-service-body">
+                        <h3 class="car-service-center-name">Speedy Motors Garage</h3>
+                        <div class="car-service-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star-half-stroke"></i>
+                            <b>4.7</b> <span>(98 reviews)</span>
+                        </div>
+                        <div><i class="fa-solid fa-location-dot me-2"></i>Entebbe</div>
+                        <div class="car-service-tags">
+                            <span><i class="fa-solid fa-check"></i>Servicing</span>
+                            <span><i class="fa-solid fa-check"></i>Brakes</span>
+                            <span><i class="fa-solid fa-check"></i>AC Repair</span>
+                        </div>
+                        <div class="car-service-foot">
+                            <a href="tel:+256701654321"><i class="fa-solid fa-phone me-2"></i>+256 701 654321</a>
+                            <a href="#" class="btn btn-main">Contact Centre</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="car-service-center">
+                    <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=600&q=70&auto=format&fit=crop"
+                        onerror="this.onerror=null;this.src='https://loremflickr.com/600/300/car,mechanic?lock=3'"
+                        class="car-service-photo" alt="Kampala Auto Care">
+                    <span class="car-service-verified"><i class="fa-solid fa-circle-check me-1"></i>Verified</span>
+                    <div class="car-service-body">
+                        <h3 class="car-service-center-name">Kampala Auto Care</h3>
+                        <div class="car-service-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star-half-stroke"></i>
+                            <b>4.9</b> <span>(110 reviews)</span>
+                        </div>
+                        <div><i class="fa-solid fa-location-dot me-2"></i>Kampala</div>
+                        <div class="car-service-tags">
+                            <span><i class="fa-solid fa-check"></i>Servicing</span>
+                            <span><i class="fa-solid fa-check"></i>Tyres</span>
+                            <span><i class="fa-solid fa-check"></i>Battery</span>
+                        </div>
+                        <div class="car-service-foot">
+                            <a href="tel:+256703987654"><i class="fa-solid fa-phone me-2"></i>+256 703 987654</a>
+                            <a href="#" class="btn btn-main">Contact Centre</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="car-service-center">
+                    <img src="https://loremflickr.com/600/300/car,service?lock=4" class="car-service-photo"
+                        alt="Jinja Car Service Centre">
+                    <span class="car-service-verified"><i class="fa-solid fa-circle-check me-1"></i>Verified</span>
+                    <div class="car-service-body">
+                        <h3 class="car-service-center-name">Jinja Car Service Centre</h3>
+                        <div class="car-service-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star-half-stroke"></i>
+                            <b>4.6</b> <span>(75 reviews)</span>
+                        </div>
+                        <div><i class="fa-solid fa-location-dot me-2"></i>Jinja</div>
+                        <div class="car-service-tags">
+                            <span><i class="fa-solid fa-check"></i>Servicing</span>
+                            <span><i class="fa-solid fa-check"></i>Diagnostics</span>
+                            <span><i class="fa-solid fa-check"></i>AC Repair</span>
+                        </div>
+                        <div class="car-service-foot">
+                            <a href="tel:+256757111222"><i class="fa-solid fa-phone me-2"></i>+256 757 111222</a>
+                            <a href="#" class="btn btn-main">Contact Centre</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+    <!-- car service trust bar : style -->
+    <style>
+        .car-service-trust {
+            display: flex;
+            flex-wrap: wrap;
+            background: var(--black);
+            border-top: 1px solid #2e2e35;
+            border-bottom: 1px solid #2e2e35;
+        }
+
+        .car-service-points {
+            flex: 1 1 100%;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+        }
+
+        .car-service-point {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 16px 24px;
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 1.35;
+        }
+
+        .car-service-point i {
+            font-size: 34px;
+        }
+
+        .car-service-promo {
+            flex: 1 1 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 18px 24px;
+            background: linear-gradient(100deg, var(--red), #9d0f15);
+        }
+
+        .car-service-promo-title {
+            margin: 0;
+            font-size: clamp(18px, 1.6vw, 26px);
+            font-weight: 900;
+            font-style: italic;
+        }
+
+        .car-service-promo-title small {
+            display: block;
+            margin-top: 4px;
+            font-size: .7em;
+        }
+
+        .car-service-promo-car {
+            font-size: 56px;
+        }
+
+        @media (min-width: 576px) {
+            .car-service-points {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .car-service-points {
+                flex: 1;
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+            }
+
+            .car-service-point {
+                justify-content: center;
+                padding: 14px 10px;
+            }
+
+            .car-service-point+.car-service-point {
+                border-left: 1px solid var(--red);
+            }
+
+            /* slanted red box */
+            .car-service-promo {
+                flex: 0 0 30%;
+                padding-left: 56px;
+                clip-path: polygon(36px 0, 100% 0, 100% 100%, 0 100%);
+            }
+        }
+    </style>
+
+    <!-- car service trust bar : html -->
+    <section class="car-service-trust">
+        <div class="car-service-points">
+            <div class="car-service-point">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Trusted &amp; Verified<br>Service Centers</span>
+            </div>
+            <div class="car-service-point">
+                <i class="fa-solid fa-thumbs-up"></i>
+                <span>Quality Service<br>Guaranteed</span>
+            </div>
+            <div class="car-service-point">
+                <i class="fa-regular fa-clock"></i>
+                <span>Convenient Locations<br>Across Uganda</span>
+            </div>
+            <div class="car-service-point">
+                <i class="fa-solid fa-headset"></i>
+                <span>Professional<br>Support</span>
+            </div>
+        </div>
+
+        <div class="car-service-promo">
+            <h2 class="car-service-promo-title">
+                Keep Your Car in Top Shape
+                <small>with MOTORPAGE UG</small>
+            </h2>
+            <i class="fa-solid fa-car-side car-service-promo-car"></i>
+        </div>
+    </section>
+
+    <!-- ========== PAGE CONTENT END ========== -->
+
+
+
+
+
+    <footer class="ft">
+        <div class="container-fluid px-3 px-xl-5">
+            <div class="ft-cta">
+                <h2>Want to sell your vehicle?</h2>
+                <a href="#" class="ft-btn">List Your Vehicle <i class="fa-solid fa-arrow-right ms-2"></i></a>
+            </div>
+        </div>
+
+        <div class="container-fluid px-3 px-xl-5 ft-grid">
+            <div class="ft-about">
+                <a href="#"><img src="./assets/logo.jpg" alt="MOTOR PAGE" class="ft-logo"></a>
+                <p>Your Complete Auto Solution –<br>Cars, Vans, Trucks, Accessories &amp; More.</p>
+                <div class="ft-social">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="ft-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+
+            <div class="ft-links">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="#">Cars</a></li>
+                    <li><a href="#">Vans</a></li>
+                    <li><a href="#">Trucks</a></li>
+                    <li><a href="#">Accessories</a></li>
+                    <li><a href="#">Parts</a></li>
+                    <li><a href="#">Private Seller</a></li>
+                </ul>
+            </div>
+
+            <div class="ft-links">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#">Car Service</a></li>
+                    <li><a href="#">Truck Service</a></li>
+                    <li><a href="#">Maintenance</a></li>
+                    <li><a href="#">Repair</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+            </div>
+
+            <div class="ft-contact">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li><i class="fa-solid fa-phone"></i><a href="tel:+919501170951">+91 9501170951</a></li>
+                    <li><i class="fa-solid fa-envelope"></i><a
+                            href="mailto:developer.jot@gmail.com">developer.jot@gmail.com</a></li>
+                    <li><i class="fa-solid fa-location-dot"></i>India</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="ft-mark" aria-hidden="true">MOTOR PAGE</div>
+
+        <div class="ft-bottom">
+            <div
+                class="container-fluid px-3 px-xl-5 d-flex flex-wrap justify-content-center justify-content-md-between gap-2">
+                <span>© 2026 MotorPage. All Rights Reserved.</span>
+                <div class="ft-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms &amp; Conditions</a>
+                    <a href="#">Shipping Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <nav class="dock" aria-label="Quick navigation">
+        <a href="index.html" aria-current="page"><i class="fa-solid fa-house"></i>Home</a>
+        <a href="shop.html" class="active"><i class="fa-solid fa-store"></i>Shop</a>
+        <a href="about.html"><i class="fa-solid fa-circle-info"></i>About</a>
+        <a href="contact.html"><i class="fa-solid fa-phone"></i>Contact</a>
+        <a href="account.html"><i class="fa-solid fa-user"></i>Account</a>
+    </nav>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+    <script src="./assets/script.js"></script>
+</body>
+
+</html>

@@ -10,277 +10,9 @@
         rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
-    <style>
-        :root {
-            --red: #e31b23;
-            --black: #0b0b0d;
-            --dark: #1d1d21;
-            --white: #ffffff;
-            --grey: #b4b4ba;
-        }
 
-        body {
-            font-family: Roboto, Arial, sans-serif;
-            background: var(--black);
-            color: var(--white);
-        }
+    <link rel="stylesheet" href="./assets/style.css">
 
-        a {
-            color: var(--white);
-            text-decoration: none;
-        }
-
-        /* Top bar */
-        .topbar {
-            font-size: 13px;
-            border-bottom: 1px solid var(--dark);
-            padding: 7px 0;
-        }
-
-        .topbar .sep {
-            border-left: 1px solid var(--dark);
-            padding-left: 24px;
-        }
-
-        .social a {
-            display: inline-grid;
-            place-items: center;
-            width: 22px;
-            height: 22px;
-            border-radius: 50%;
-            background: var(--white);
-            color: var(--black);
-            margin-left: 6px;
-        }
-
-        /* Header */
-        .main-header {
-            background: var(--black);
-            padding: 10px 0;
-        }
-
-        .logo img {
-            width: 130px;
-            height: 42px;
-            object-fit: contain;
-            color: var(--white);
-            font-weight: 900;
-            font-style: italic;
-        }
-
-        .main-header .nav-link {
-            color: var(--white);
-            font-weight: 500;
-            font-size: 14px;
-            border-radius: 6px;
-            padding: 8px 12px;
-        }
-
-        .main-header .nav-link:hover,
-        .main-header .nav-link.show {
-            color: var(--red);
-        }
-
-        .main-header .nav-link.active {
-            background: var(--red);
-            color: var(--white);
-        }
-
-        .dropdown-menu {
-            background: var(--dark);
-            border: 0;
-            border-top: 2px solid var(--red);
-            margin-top: 0 !important;
-        }
-
-        .dropdown-item {
-            color: var(--white);
-            font-size: 14px;
-            padding: 9px 18px;
-        }
-
-        .dropdown-item:hover,
-        .dropdown-item:focus,
-        .dropdown-item.active {
-            background: var(--red);
-            color: var(--white);
-        }
-
-        .search {
-            display: flex;
-            align-items: center;
-            background: var(--dark);
-            border-radius: 30px;
-            padding: 7px 16px;
-        }
-
-        .search input {
-            background: none;
-            border: 0;
-            outline: 0;
-            color: var(--white);
-            width: 100%;
-            font-size: 14px;
-        }
-
-        .search input::placeholder {
-            color: var(--grey);
-        }
-
-        .search button {
-            background: none;
-            border: 0;
-            color: var(--white);
-        }
-
-        .search:focus-within {
-            box-shadow: 0 0 0 2px var(--red);
-        }
-
-        .icon {
-            position: relative;
-            font-size: 19px;
-        }
-
-        .icon span {
-            position: absolute;
-            top: -9px;
-            right: -10px;
-            background: var(--red);
-            border-radius: 50%;
-            width: 17px;
-            height: 17px;
-            font-size: 10px;
-            display: grid;
-            place-items: center;
-        }
-
-        .navbar-toggler {
-            border: 1px solid var(--grey);
-            color: var(--white);
-        }
-
-        /* Hero */
-        .hero-slide {
-            min-height: clamp(380px, 38vw, 620px);
-            display: flex;
-            align-items: center;
-            padding: 40px 0 55px;
-            background: linear-gradient(90deg, var(--black) 8%, color-mix(in srgb, var(--black) 60%, transparent) 45%, transparent 75%), var(--bg) center / cover no-repeat, var(--black);
-        }
-
-        .tagline {
-            color: var(--red);
-            font-style: italic;
-            font-weight: 500;
-            font-size: clamp(16px, 1.5vw, 22px);
-        }
-
-        .tagline::after {
-            content: "";
-            display: inline-block;
-            width: 90px;
-            height: 2px;
-            background: var(--red);
-            margin-left: 10px;
-            vertical-align: middle;
-        }
-
-        .title {
-            font-weight: 900;
-            font-style: italic;
-            font-size: clamp(38px, 5vw, 80px);
-            line-height: 1.02;
-        }
-
-        .title span {
-            display: block;
-            color: var(--red);
-        }
-
-        .text {
-            font-style: italic;
-            font-weight: 500;
-            font-size: clamp(15px, 1.6vw, 24px);
-            margin-bottom: 26px;
-        }
-
-        .btn-main,
-        .btn-line {
-            border-radius: 30px;
-            padding: 11px 26px;
-            font-weight: 700;
-            font-size: 14px;
-            color: var(--white);
-            border: 1px solid var(--white);
-        }
-
-        .btn-main {
-            background: var(--red);
-            border-color: var(--red);
-        }
-
-        .btn-main:hover,
-        .btn-line:hover {
-            background: var(--white);
-            border-color: var(--white);
-            color: var(--black);
-        }
-
-        .carousel-indicators [data-bs-target] {
-            width: 9px;
-            height: 9px;
-            border: 0;
-            border-radius: 10px;
-            margin: 0 5px;
-        }
-
-        .carousel-indicators .active {
-            width: 16px;
-            background: var(--red);
-        }
-
-        @media (min-width: 1200px) {
-            .search {
-                width: 190px;
-            }
-
-            .dropdown:hover>.dropdown-menu {
-                display: block;
-            }
-        }
-
-        @media (min-width: 1400px) {
-            .main-header .nav-link {
-                font-size: 15px;
-                padding: 9px 16px;
-            }
-
-            .search {
-                width: 240px;
-            }
-        }
-
-        @media (max-width: 1199.98px) {
-            .navbar-collapse {
-                max-height: 70vh;
-                overflow-y: auto;
-                margin-top: 10px;
-            }
-
-            .main-header .nav-link {
-                padding: 11px 14px;
-            }
-        }
-
-        @media (max-width: 767.98px) {
-            .hero-slide {
-                min-height: 460px;
-                align-items: flex-end;
-                background: linear-gradient(color-mix(in srgb, var(--black) 20%, transparent), var(--black)), var(--bg) center / cover no-repeat, var(--black);
-            }
-        }
-    </style>
 </head>
 
 <body>
@@ -305,12 +37,12 @@
     <header class="main-header sticky-top">
         <nav class="navbar navbar-expand-xl navbar-dark p-0">
             <div class="container-fluid px-3 px-xl-5">
-                <a class="navbar-brand logo" href="#"><img src="assets/images/logo.png" alt="MOTOR PAGE"></a>
+                <a class="navbar-brand logo" href="#"><img src="./assets/logo.jpg" alt="MOTOR PAGE"></a>
 
                 <div class="d-flex align-items-center gap-4 ms-auto order-xl-3">
                     <a href="#" class="icon" aria-label="Account"><i class="fa-solid fa-user"></i></a>
-                    <a href="#" class="icon" aria-label="Cart"><i
-                            class="fa-solid fa-cart-shopping"></i><span>0</span></a>
+                    <!-- <a href="#" class="icon" aria-label="Cart"><i
+                            class="fa-solid fa-cart-shopping"></i><span>0</span></a> -->
                     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
                         aria-controls="mainNav" aria-expanded="false" aria-label="Open menu"><i
                             class="fa-solid fa-bars"></i></button>
@@ -384,16 +116,17 @@
     </header>
 
     <section id="hero" class="carousel slide carousel-fade">
-        <div class="carousel-indicators"><button type="button" data-bs-target="#hero" data-bs-slide-to="0"
-                class="active" aria-current="true" aria-label="Slide 1"></button><button type="button"
-                data-bs-target="#hero" data-bs-slide-to="1" aria-label="Slide 2"></button><button type="button"
-                data-bs-target="#hero" data-bs-slide-to="2" aria-label="Slide 3"></button></div>
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#hero" data-bs-slide-to="0" class="active" aria-current="true"
+                aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#hero" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#hero" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
         <div class="carousel-inner">
-
-
-
             <div class="carousel-item active">
-                <div class="hero-slide" style="--bg: url('./assets/img/home/home-banner-1.png')">
+                <div class="hero-slide">
+                    <img src="./assets/img/home/home-banner-1.png" class="hero-img" alt="Premium auto marketplace">
                     <div class="container-fluid px-3 px-xl-5">
                         <p class="tagline">Drive better. Live better.</p>
                         <h1 class="title">Premium Auto <span>Marketplace</span></h1>
@@ -405,8 +138,10 @@
                     </div>
                 </div>
             </div>
+
             <div class="carousel-item">
-                <div class="hero-slide" style="--bg: url('./assets/img/home/home-banner-2.png')">
+                <div class="hero-slide">
+                    <img src="./assets/img/home/home-banner-2.png" class="hero-img" alt="Trusted cars and trucks">
                     <div class="container-fluid px-3 px-xl-5">
                         <p class="tagline">Find your next ride.</p>
                         <h2 class="title">Trusted Cars <span>and Trucks</span></h2>
@@ -418,8 +153,10 @@
                     </div>
                 </div>
             </div>
+
             <div class="carousel-item">
-                <div class="hero-slide" style="--bg: url('./assets/img/home/home-banner-3.png')">
+                <div class="hero-slide">
+                    <img src="./assets/img/home/home-banner-3.png" class="hero-img" alt="Genuine parts and accessories">
                     <div class="container-fluid px-3 px-xl-5">
                         <p class="tagline">Upgrade with confidence.</p>
                         <h2 class="title">Genuine Parts <span>and Accessories</span></h2>
@@ -454,18 +191,12 @@
         }
 
         .cat-list {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 12px;
             list-style: none;
             margin: 0;
             padding: 0;
-        }
-
-        /* 2 cards per row on mobile */
-        .cat-list li {
-            width: calc((100% - 12px) / 2);
         }
 
         .cat-card {
@@ -497,15 +228,17 @@
         }
 
         .cat-name {
-            font-size: 17px;
+            font-size: 15px;
             font-weight: 700;
-            line-height: 1.2;
+            line-height: 1.25;
         }
 
         .cat-link {
             font-size: 13px;
             font-weight: 500;
-            margin-top: 4px;
+            margin-top: auto;
+            /* keeps "Shop Now" lined up */
+            padding-top: 6px;
         }
 
         .cat-link i {
@@ -517,17 +250,17 @@
             color: var(--red);
         }
 
-        /* 4 cards per row on tablet */
+        /* 4 cards per row on tablet and laptop */
         @media (min-width: 768px) {
-            .cat-list li {
-                width: calc((100% - 36px) / 4);
+            .cat-list {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
             }
         }
 
-        /* all 7 in one row on desktop */
-        @media (min-width: 1200px) {
-            .cat-list li {
-                width: calc((100% - 72px) / 7);
+        /* all 8 in one row on large screens */
+        @media (min-width: 1400px) {
+            .cat-list {
+                grid-template-columns: repeat(8, minmax(0, 1fr));
             }
         }
     </style>
@@ -545,14 +278,6 @@
                 </li>
                 <li>
                     <a href="#" class="cat-card">
-                        <img src="https://images.unsplash.com/photo-1527786356703-4b100091cd2c?w=400&q=70&auto=format&fit=crop"
-                            onerror="this.onerror=null;this.src='https://loremflickr.com/400/260/van'" alt="Vans">
-                        <span class="cat-name">Vans</span>
-                        <span class="cat-link">Shop Now <i class="fa-solid fa-arrow-right"></i></span>
-                    </a>
-                </li>
-                <li>
-                    <a href="#" class="cat-card">
                         <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=400&q=70&auto=format&fit=crop"
                             onerror="this.onerror=null;this.src='https://loremflickr.com/400/260/truck'" alt="Trucks">
                         <span class="cat-name">Trucks</span>
@@ -561,40 +286,53 @@
                 </li>
                 <li>
                     <a href="#" class="cat-card">
-                        <img src="https://loremflickr.com/400/260/wheel,rim" alt="Accessories">
-                        <span class="cat-name">Accessories</span>
-                        <span class="cat-link">Shop Now <i class="fa-solid fa-arrow-right"></i></span>
-                    </a>
-                </li>
-                <li>
-                    <a href="#" class="cat-card">
-                        <img src="https://loremflickr.com/400/260/brake,disc" alt="Parts">
-                        <span class="cat-name">Parts</span>
-                        <span class="cat-link">Shop Now <i class="fa-solid fa-arrow-right"></i></span>
+                        <img src="https://loremflickr.com/400/260/car,showroom" alt="Trusted Dealerships">
+                        <span class="cat-name">Trusted Dealerships</span>
+                        <span class="cat-link">View Dealers <i class="fa-solid fa-arrow-right"></i></span>
                     </a>
                 </li>
                 <li>
                     <a href="#" class="cat-card">
                         <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=400&q=70&auto=format&fit=crop"
                             onerror="this.onerror=null;this.src='https://loremflickr.com/400/260/handshake'"
-                            alt="Private Seller">
-                        <span class="cat-name">Private Seller</span>
+                            alt="Private Sellers">
+                        <span class="cat-name">Private Sellers</span>
+                        <span class="cat-link">View Listings <i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="cat-card">
+                        <img src="https://loremflickr.com/400/260/wheel,rim" alt="Car Accessories">
+                        <span class="cat-name">Car Accessories</span>
+                        <span class="cat-link">Shop Now <i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="cat-card">
+                        <img src="https://loremflickr.com/400/260/brake,disc" alt="Vehicle Spare Parts">
+                        <span class="cat-name">Vehicle Spare Parts</span>
                         <span class="cat-link">Shop Now <i class="fa-solid fa-arrow-right"></i></span>
                     </a>
                 </li>
                 <li>
                     <a href="#" class="cat-card">
                         <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&q=70&auto=format&fit=crop"
-                            onerror="this.onerror=null;this.src='https://loremflickr.com/400/260/mechanic'"
-                            alt="Services">
-                        <span class="cat-name">Services</span>
-                        <span class="cat-link">Shop Now <i class="fa-solid fa-arrow-right"></i></span>
+                            onerror="this.onerror=null;this.src='https://loremflickr.com/400/260/garage'"
+                            alt="Trusted Garages">
+                        <span class="cat-name">Trusted Garages</span>
+                        <span class="cat-link">Find Garages <i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="cat-card">
+                        <img src="https://loremflickr.com/400/260/tow,truck" alt="Car Breakdown and Recovery">
+                        <span class="cat-name">Car Breakdown &amp; Recovery</span>
+                        <span class="cat-link">Get Help <i class="fa-solid fa-arrow-right"></i></span>
                     </a>
                 </li>
             </ul>
         </div>
     </section>
-
 
 
 
@@ -1365,219 +1103,7 @@
 
 
 
-    <style>
-        .ft {
-            position: relative;
-            overflow: hidden;
-            margin-top: 60px;
-            padding-top: 1px;
-            font-size: 14px;
-            background:
-                radial-gradient(circle at 0 20%, rgba(227, 27, 35, .3), transparent 35%),
-                radial-gradient(circle at 100% 90%, rgba(227, 27, 35, .22), transparent 35%),
-                #101014;
-            border-top: 4px solid var(--red);
-        }
 
-        /* red call-to-action banner */
-        .ft-cta {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: 16px;
-            margin-top: 28px;
-            padding: 24px 32px;
-            border-radius: 18px;
-            background: repeating-linear-gradient(115deg, transparent 0 40px, rgba(255, 255, 255, .05) 40px 80px),
-                linear-gradient(100deg, var(--red), #7d0c11);
-            box-shadow: 0 16px 40px rgba(227, 27, 35, .3);
-        }
-
-        .ft-cta h2 {
-            margin: 0;
-            font-size: clamp(22px, 2.8vw, 36px);
-            font-weight: 900;
-            font-style: italic;
-        }
-
-        .ft-btn {
-            background: var(--white);
-            color: #0b0b0d;
-            border-radius: 30px;
-            padding: 12px 26px;
-            font-weight: 700;
-        }
-
-        .ft-btn:hover {
-            background: #0b0b0d;
-            color: var(--white);
-        }
-
-        .ft-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 32px 18px;
-            padding-top: 40px;
-            padding-bottom: 20px;
-        }
-
-        .ft-about,
-        .ft-contact {
-            grid-column: 1 / -1;
-        }
-
-        .ft-logo {
-            width: 170px;
-            height: 56px;
-            object-fit: contain;
-            object-position: left;
-            font-weight: 900;
-            font-style: italic;
-        }
-
-        .ft-about p {
-            margin: 12px 0 18px;
-            color: var(--grey);
-        }
-
-        .ft-social {
-            display: flex;
-            gap: 10px;
-        }
-
-        .ft-social a {
-            display: grid;
-            place-items: center;
-            width: 40px;
-            height: 40px;
-            border-radius: 10px;
-            background: #24242a;
-            transition: transform .2s, background .2s;
-        }
-
-        .ft-social a:hover {
-            background: var(--red);
-            transform: translateY(-4px);
-        }
-
-        .ft h3 {
-            font-size: 19px;
-            font-weight: 900;
-            font-style: italic;
-            margin-bottom: 20px;
-        }
-
-        .ft h3::after {
-            content: "";
-            display: block;
-            width: 46px;
-            height: 4px;
-            margin-top: 8px;
-            background: var(--red);
-            transform: skewX(-35deg);
-        }
-
-        .ft ul {
-            list-style: none;
-            margin: 0;
-            padding: 0;
-        }
-
-        .ft-links a {
-            display: inline-block;
-            padding: 4px 0;
-            color: #c9c9d0;
-            transition: transform .2s, color .2s;
-        }
-
-        .ft-links a::before {
-            content: "›";
-            color: var(--red);
-            font-weight: 700;
-            margin-right: 8px;
-        }
-
-        .ft-links a:hover {
-            color: var(--white);
-            transform: translateX(6px);
-        }
-
-        .ft-contact {
-            padding: 20px;
-            border-radius: 16px;
-            background: rgba(255, 255, 255, .05);
-            border: 1px solid rgba(255, 255, 255, .12);
-        }
-
-        .ft-contact li {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 12px;
-            overflow-wrap: anywhere;
-        }
-
-        .ft-contact i {
-            display: grid;
-            place-items: center;
-            flex: 0 0 34px;
-            height: 34px;
-            border-radius: 50%;
-            background: var(--red);
-        }
-
-        /* big outlined brand name */
-        .ft-mark {
-            text-align: center;
-            white-space: nowrap;
-            font-size: 12.5vw;
-            font-weight: 900;
-            font-style: italic;
-            line-height: 1;
-            color: transparent;
-            -webkit-text-stroke: 1px rgba(255, 255, 255, .16);
-            user-select: none;
-        }
-
-        .ft-bottom {
-            background: #000;
-            padding: 16px 0;
-            font-size: 13px;
-        }
-
-        .ft-legal {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 20px;
-        }
-
-        .ft a:not(.ft-btn):hover {
-            color: var(--white);
-        }
-
-        .ft-legal a:hover {
-            text-decoration: underline;
-        }
-
-        @media (min-width: 768px) {
-            .ft-grid {
-                grid-template-columns: repeat(3, minmax(0, 1fr));
-            }
-        }
-
-        @media (min-width: 1200px) {
-            .ft-grid {
-                grid-template-columns: 1.5fr 1fr 1fr 1fr 1.6fr;
-            }
-
-            .ft-about,
-            .ft-contact {
-                grid-column: auto;
-            }
-        }
-    </style>
 
     <footer class="ft">
         <div class="container-fluid px-3 px-xl-5">
@@ -1589,7 +1115,7 @@
 
         <div class="container-fluid px-3 px-xl-5 ft-grid">
             <div class="ft-about">
-                <a href="#"><img src="assets/images/logo.png" alt="MOTOR PAGE" class="ft-logo"></a>
+                <a href="#"><img src="./assets/logo.jpg" alt="MOTOR PAGE" class="ft-logo"></a>
                 <p>Your Complete Auto Solution –<br>Cars, Vans, Trucks, Accessories &amp; More.</p>
                 <div class="ft-social">
                     <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
@@ -1671,56 +1197,6 @@
 
 
 
-    <style>
-        .ft-bottom {
-            padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px));
-            /* so the nav doesn't cover the footer */
-        }
-
-        .dock {
-            position: fixed;
-            left: 50%;
-            bottom: calc(14px + env(safe-area-inset-bottom, 0px));
-            transform: translateX(-50%);
-            z-index: 1050;
-            display: flex;
-            gap: 4px;
-            width: min(440px, calc(100% - 24px));
-            padding: 8px;
-            border-radius: 40px;
-            background: rgba(29, 29, 33, .85);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border: 1px solid rgba(255, 255, 255, .14);
-            box-shadow: 0 12px 32px rgba(0, 0, 0, .65);
-        }
-
-        .dock a {
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 3px;
-            padding: 8px 0;
-            border-radius: 30px;
-            color: #b4b4ba;
-            font-size: 11px;
-            font-weight: 500;
-        }
-
-        .dock i {
-            font-size: 19px;
-        }
-
-        .dock a:hover {
-            color: #fff;
-        }
-
-        .dock a.active {
-            background: #e31b23;
-            color: #fff;
-        }
-    </style>
 
     <nav class="dock" aria-label="Quick navigation">
         <a href="index.html" aria-current="page"><i class="fa-solid fa-house"></i>Home</a>
@@ -1755,28 +1231,9 @@
 
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script>
-        $(function () {
-            // start the slider
-            new bootstrap.Carousel('#hero', { interval: 5000, ride: 'carousel' });
 
-            // move the active class on click
-            $('.main-header .nav-link:not(.dropdown-toggle)').on('click', function () {
-                $('.main-header .nav-link, .dropdown-item').removeClass('active');
-                $(this).addClass('active');
-                bootstrap.Collapse.getOrCreateInstance('#mainNav', { toggle: false }).hide();
-            });
 
-            $('.dropdown-item').on('click', function () {
-                $('.main-header .nav-link, .dropdown-item').removeClass('active');
-                $(this).addClass('active');
-                $(this).closest('.dropdown').children('.nav-link').addClass('active');
-                bootstrap.Collapse.getOrCreateInstance('#mainNav', { toggle: false }).hide();
-            });
-
-            $('.search').on('submit', function (e) { e.preventDefault(); });
-        });
-    </script>
+    <script src="./assets/script.js"></script>
 </body>
 
 </html>
