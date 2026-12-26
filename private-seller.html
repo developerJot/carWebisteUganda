@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motor Page | Premium Auto Marketplace</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="./assets/style.css">
+
+
+</head>
+
+<body>
+
+    <div class="topbar">
+        <div
+            class="container-fluid px-3 px-xl-5 d-flex flex-wrap justify-content-center justify-content-md-between gap-2">
+            <div class="d-flex flex-wrap gap-4">
+                <span><i class="fa-solid fa-truck-fast me-2"></i>Free Shipping All Over India</span>
+                <a href="tel:+919501170951" class="sep"><i class="fa-solid fa-phone me-2"></i>+91 9501170951</a>
+                <a href="mailto:developer.jot@gmail.com" class="sep d-none d-lg-inline"><i
+                        class="fa-solid fa-envelope me-2"></i>developer.jot@gmail.com</a>
+            </div>
+            <div class="social d-none d-md-block">Follow Us: <a href="#" aria-label="Facebook"><i
+                        class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i
+                        class="fa-brands fa-instagram"></i></a><a href="#" aria-label="YouTube"><i
+                        class="fa-brands fa-youtube"></i></a><a href="#" aria-label="WhatsApp"><i
+                        class="fa-brands fa-whatsapp"></i></a></div>
+        </div>
+    </div>
+
+    <header class="main-header sticky-top">
+        <nav class="navbar navbar-expand-xl navbar-dark p-0">
+            <div class="container-fluid px-3 px-xl-5">
+                <a class="navbar-brand logo" href="#"><img src="./assets/logo.jpg" alt="MOTOR PAGE"></a>
+
+                <div class="d-flex align-items-center gap-4 ms-auto order-xl-3">
+                    <a href="#" class="icon" aria-label="Account"><i class="fa-solid fa-user"></i></a>
+                    <!-- <a href="#" class="icon" aria-label="Cart"><i
+                            class="fa-solid fa-cart-shopping"></i><span>0</span></a> -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                        aria-controls="mainNav" aria-expanded="false" aria-label="Open menu"><i
+                            class="fa-solid fa-bars"></i></button>
+                </div>
+
+                <div class="collapse navbar-collapse order-xl-2" id="mainNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Cars</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item active" href="#">Sedan</a></li>
+                                <li><a class="dropdown-item" href="#">SUV</a></li>
+                                <li><a class="dropdown-item" href="#">Hatchback</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Vans</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Cargo vans</a></li>
+                                <li><a class="dropdown-item" href="#">Passenger vans</a></li>
+                                <li><a class="dropdown-item" href="#">Camper vans</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Accessories</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Interior</a></li>
+                                <li><a class="dropdown-item" href="#">Exterior</a></li>
+                                <li><a class="dropdown-item" href="#">Electronics</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Parts</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Engine</a></li>
+                                <li><a class="dropdown-item" href="#">Brakes</a></li>
+                                <li><a class="dropdown-item" href="#">Wheels and tyres</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Private Seller</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Sell your vehicle</a></li>
+                                <li><a class="dropdown-item" href="#">My listings</a></li>
+                                <li><a class="dropdown-item" href="#">Seller guide</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Services</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Car servicing</a></li>
+                                <li><a class="dropdown-item" href="#">Insurance</a></li>
+                                <li><a class="dropdown-item" href="#">Finance</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <form class="search my-2 my-xl-0 me-xl-4" role="search">
+                        <input type="search" placeholder="Search for products.." aria-label="Search for products">
+                        <button type="submit" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="hero" class="carousel slide carousel-fade">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#hero" data-bs-slide-to="0" class="active" aria-current="true"
+                aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#hero" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#hero" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="hero-slide">
+                    <img src="./assets/img/private-seller/private-seller-banenr.png" class="hero-img"
+                        alt="Private seller holding car keys beside a vehicle for sale">
+                    <div class="container-fluid px-3 px-xl-5">
+                        <p class="tagline">Buy. Sell. Trade. Directly.</p>
+                        <h1 class="title">Private Seller <span>Marketplace</span></h1>
+                        <p class="text">List Your Vehicle for Free and<br>Reach Thousands of Buyers in Uganda!</p>
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="#" class="btn btn-main">Sell Your Car <i
+                                    class="fa-solid fa-arrow-right ms-2"></i></a>
+                            <a href="#" class="btn btn-line">Browse Listings</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="hero-slide">
+                    <img src="./assets/img/home/home-banner-2.png" class="hero-img"
+                        alt="Vehicles listed by private sellers">
+                    <div class="container-fluid px-3 px-xl-5">
+                        <p class="tagline">Your next ride is here.</p>
+                        <h2 class="title">Buy Direct from <span>Owners</span></h2>
+                        <p class="text">Browse Private Listings and<br>Contact Sellers Directly.</p>
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="#" class="btn btn-main">Browse Listings <i
+                                    class="fa-solid fa-arrow-right ms-2"></i></a>
+                            <a href="#" class="btn btn-line">Sell Your Car</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="hero-slide">
+                    <img src="./assets/img/home/home-banner-3.png" class="hero-img" alt="Sell your vehicle online">
+                    <div class="container-fluid px-3 px-xl-5">
+                        <p class="tagline">Simple and fast.</p>
+                        <h2 class="title">Sell Your Vehicle <span>Quickly &amp; Safely</span></h2>
+                        <p class="text">Add Photos, Details and Price<br>to Start Receiving Offers.</p>
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="#" class="btn btn-main">List Your Vehicle <i
+                                    class="fa-solid fa-arrow-right ms-2"></i></a>
+                            <a href="#" class="btn btn-line">Browse Listings</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <style>
+        .private-seller-how {
+            padding: 32px 0;
+            background: var(--black);
+            border-bottom: 1px solid var(--dark);
+        }
+
+        .private-seller-head {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 28px;
+        }
+
+        .private-seller-head i {
+            font-size: 30px;
+            color: var(--red);
+        }
+
+        .private-seller-heading {
+            margin: 0;
+            font-size: clamp(22px, 2.4vw, 32px);
+            font-weight: 900;
+            font-style: italic;
+        }
+
+        .private-seller-rule {
+            flex: 1;
+            height: 2px;
+            background: linear-gradient(90deg, var(--red), transparent);
+        }
+
+        .private-seller-steps {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .private-seller-step {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .private-seller-icon {
+            font-size: 44px;
+            width: 60px;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .private-seller-title {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin: 0 0 6px;
+            font-size: 17px;
+            font-weight: 700;
+        }
+
+        .private-seller-num {
+            display: grid;
+            place-items: center;
+            flex: 0 0 26px;
+            height: 26px;
+            border-radius: 50%;
+            background: var(--red);
+            font-size: 14px;
+        }
+
+        .private-seller-text {
+            margin: 0;
+            padding-left: 34px;
+            font-size: 14px;
+            color: var(--grey);
+        }
+
+        .private-seller-arrow {
+            font-size: 22px;
+            color: var(--red);
+        }
+
+        .private-seller-action {
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .private-seller-step {
+            transition: opacity .5s, transform .5s;
+        }
+
+        .private-seller-hide {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        @media (max-width: 1199.98px) {
+            .private-seller-steps {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 28px 20px;
+            }
+
+            .private-seller-arrow {
+                display: none;
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            .private-seller-steps {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+    <section class="private-seller-how">
+        <div class="container-fluid px-3 px-xl-5">
+            <div class="private-seller-head">
+                <i class="fa-solid fa-handshake"></i>
+                <h2 class="private-seller-heading">How It Works</h2>
+                <span class="private-seller-rule"></span>
+            </div>
+
+            <div class="private-seller-steps">
+                <div class="private-seller-step">
+                    <i class="fa-solid fa-user private-seller-icon"></i>
+                    <div>
+                        <h3 class="private-seller-title"><span class="private-seller-num">1</span>Create Your Free
+                            Account
+                        </h3>
+                        <p class="private-seller-text">Sign up in minutes.</p>
+                    </div>
+                </div>
+
+                <i class="fa-solid fa-chevron-right private-seller-arrow"></i>
+
+                <div class="private-seller-step">
+                    <i class="fa-solid fa-taxi private-seller-icon"></i>
+                    <div>
+                        <h3 class="private-seller-title"><span class="private-seller-num">2</span>List Your Vehicle</h3>
+                        <p class="private-seller-text">Add photos, details<br>and price.</p>
+                    </div>
+                </div>
+
+                <i class="fa-solid fa-chevron-right private-seller-arrow"></i>
+
+                <div class="private-seller-step">
+                    <i class="fa-solid fa-users private-seller-icon"></i>
+                    <div>
+                        <h3 class="private-seller-title"><span class="private-seller-num">3</span>Reach Buyers</h3>
+                        <p class="private-seller-text">Get genuine offers<br>from buyers across India.</p>
+                    </div>
+                </div>
+
+                <i class="fa-solid fa-chevron-right private-seller-arrow"></i>
+
+                <div class="private-seller-step">
+                    <i class="fa-solid fa-handshake private-seller-icon"></i>
+                    <div>
+                        <h3 class="private-seller-title"><span class="private-seller-num">4</span>Sell &amp; Get Paid
+                        </h3>
+                        <p class="private-seller-text">Close the deal safely.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="private-seller-action">
+                <a href="#" class="btn btn-main">List Your Vehicle <i class="fa-solid fa-arrow-right ms-2"></i></a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <style>
+        .private-seller-listings {
+            --yellow: #ffb400;
+            padding: 24px 0 32px;
+            background: var(--black);
+        }
+
+        .private-seller-list-head {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 18px;
+        }
+
+        .private-seller-list-head>i {
+            font-size: 26px;
+            color: var(--yellow);
+        }
+
+        .private-seller-list-title {
+            margin: 0;
+            font-size: clamp(20px, 2.4vw, 32px);
+            font-weight: 900;
+            font-style: italic;
+        }
+
+        .private-seller-list-rule {
+            flex: 1;
+            min-width: 40px;
+            height: 2px;
+            background: linear-gradient(90deg, var(--red), transparent);
+        }
+
+        .private-seller-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .private-seller-card {
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            border-radius: 12px;
+            background: var(--white);
+            color: var(--black);
+            transition: transform .2s;
+        }
+
+        .private-seller-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .private-seller-media {
+            position: relative;
+        }
+
+        .private-seller-media img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            object-fit: cover;
+        }
+
+        .private-seller-heart {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            display: grid;
+            place-items: center;
+            width: 34px;
+            height: 34px;
+            border: 0;
+            border-radius: 50%;
+            background: var(--white);
+            color: var(--black);
+            font-size: 17px;
+        }
+
+        .private-seller-body {
+            padding: 10px 12px 12px;
+        }
+
+        .private-seller-name {
+            margin: 0 0 6px;
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .private-seller-rating {
+            display: flex;
+            align-items: center;
+            gap: 2px;
+            font-size: 13px;
+            color: var(--yellow);
+        }
+
+        .private-seller-rating strong {
+            margin-left: 6px;
+            color: var(--black);
+        }
+
+        .private-seller-rating span {
+            margin-left: 3px;
+            color: var(--dark);
+            opacity: .7;
+        }
+
+        .private-seller-bottom {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 8px;
+            margin-top: 8px;
+        }
+
+        .private-seller-price {
+            margin: 0 0 2px;
+            font-size: 17px;
+            font-weight: 700;
+        }
+
+        .private-seller-place {
+            margin: 0;
+            font-size: 13px;
+            color: var(--dark);
+        }
+
+        .private-seller-contact.btn-main {
+            padding: 8px 14px;
+            font-size: 13px;
+        }
+
+        .private-seller-contact.btn-main:hover {
+            background: var(--black);
+            border-color: var(--black);
+            color: var(--white);
+        }
+
+        @media (max-width: 1199.98px) {
+            .private-seller-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            .private-seller-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+    <section class="private-seller-listings">
+        <div class="container-fluid px-3 px-xl-5">
+            <div class="private-seller-list-head">
+                <i class="fa-solid fa-star"></i>
+                <h2 class="private-seller-list-title">Featured Private Listings</h2>
+                <span class="private-seller-list-rule"></span>
+                <a href="#" class="btn btn-main ms-auto">View All Private Listings <i
+                        class="fa-solid fa-arrow-right ms-2"></i></a>
+            </div>
+
+            <div class="private-seller-grid">
+                <div class="private-seller-card">
+                    <div class="private-seller-media">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2019_Toyota_Corolla_Icon_Tech_VVT-i_Hybrid_1.8.jpg?width=800"
+                            alt="Toyota Corolla 2019">
+                        <button type="button" class="private-seller-heart" aria-label="Save Toyota Corolla 2019"><i
+                                class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="private-seller-body">
+                        <h3 class="private-seller-name">Toyota Corolla 2019</h3>
+                        <div class="private-seller-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                            <strong>4.7</strong><span>(32 reviews)</span>
+                        </div>
+                        <div class="private-seller-bottom">
+                            <div>
+                                <p class="private-seller-price">UGX 72,000,000</p>
+                                <p class="private-seller-place"><i class="fa-solid fa-location-dot me-1"></i>Kampala</p>
+                            </div>
+                            <a href="#" class="btn btn-main private-seller-contact">Contact Seller</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="private-seller-card">
+                    <div class="private-seller-media">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2021_Toyota_Land_Cruiser_300_(Russia)_front_view.jpg?width=800"
+                            alt="Toyota Land Cruiser 2021">
+                        <button type="button" class="private-seller-heart" aria-label="Save Toyota Land Cruiser 2021"><i
+                                class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="private-seller-body">
+                        <h3 class="private-seller-name">Toyota Land Cruiser 2021</h3>
+                        <div class="private-seller-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                            <strong>4.8</strong><span>(45 reviews)</span>
+                        </div>
+                        <div class="private-seller-bottom">
+                            <div>
+                                <p class="private-seller-price">UGX 250,000,000</p>
+                                <p class="private-seller-place"><i class="fa-solid fa-location-dot me-1"></i>Kampala</p>
+                            </div>
+                            <a href="#" class="btn btn-main private-seller-contact">Contact Seller</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="private-seller-card">
+                    <div class="private-seller-media">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2018_Honda_CR-V_(RW_MY18)_%2BSport_2WD_wagon_(2018-10-22)_01.jpg?width=800"
+                            alt="Honda CR-V 2018">
+                        <button type="button" class="private-seller-heart" aria-label="Save Honda CR-V 2018"><i
+                                class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="private-seller-body">
+                        <h3 class="private-seller-name">Honda CR-V 2018</h3>
+                        <div class="private-seller-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                            <strong>4.6</strong><span>(28 reviews)</span>
+                        </div>
+                        <div class="private-seller-bottom">
+                            <div>
+                                <p class="private-seller-price">UGX 98,000,000</p>
+                                <p class="private-seller-place"><i class="fa-solid fa-location-dot me-1"></i>Entebbe</p>
+                            </div>
+                            <a href="#" class="btn btn-main private-seller-contact">Contact Seller</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="private-seller-card">
+                    <div class="private-seller-media">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2020_Ford_Ranger_Wildtrak_second_facelift_front.jpg?width=800"
+                            alt="Ford Ranger 2020">
+                        <button type="button" class="private-seller-heart" aria-label="Save Ford Ranger 2020"><i
+                                class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="private-seller-body">
+                        <h3 class="private-seller-name">Ford Ranger 2020</h3>
+                        <div class="private-seller-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                            <strong>4.7</strong><span>(37 reviews)</span>
+                        </div>
+                        <div class="private-seller-bottom">
+                            <div>
+                                <p class="private-seller-price">UGX 125,000,000</p>
+                                <p class="private-seller-place"><i class="fa-solid fa-location-dot me-1"></i>Mukono</p>
+                            </div>
+                            <a href="#" class="btn btn-main private-seller-contact">Contact Seller</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <style>
+        .private-seller-trust {
+            padding: 8px 0 24px;
+            background: var(--black);
+        }
+
+        .private-seller-trust-row {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 12px;
+        }
+
+        .private-seller-features {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            padding: 14px 0;
+            border: 1px solid var(--dark);
+            border-radius: 10px;
+        }
+
+        .private-seller-feature {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 4px 8px;
+            text-align: center;
+        }
+
+        .private-seller-feature+.private-seller-feature {
+            border-left: 1px solid color-mix(in srgb, var(--red) 45%, transparent);
+        }
+
+        .private-seller-feature i,
+        .private-seller-feature svg {
+            height: 32px;
+            font-size: 30px;
+            color: var(--white);
+        }
+
+        .private-seller-feature p {
+            margin: 0;
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .private-seller-cta {
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 18px;
+            border-radius: 10px;
+            text-align: center;
+            background: linear-gradient(110deg, var(--red), color-mix(in srgb, var(--red) 55%, var(--black)));
+        }
+
+        .private-seller-cta-img {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            width: 60%;
+            height: 100%;
+            object-fit: cover;
+            opacity: .25;
+            mix-blend-mode: luminosity;
+            -webkit-mask-image: linear-gradient(90deg, transparent, var(--black));
+            mask-image: linear-gradient(90deg, transparent, var(--black));
+        }
+
+        .private-seller-cta h2,
+        .private-seller-cta a {
+            position: relative;
+        }
+
+        .private-seller-cta h2 {
+            margin: 0;
+            font-size: clamp(20px, 1.9vw, 28px);
+            font-weight: 900;
+            font-style: italic;
+        }
+
+        .private-seller-cta-btn.btn-main {
+            background: var(--white);
+            border-color: var(--white);
+            color: var(--black);
+            padding: 10px 32px;
+            font-size: 15px;
+        }
+
+        .private-seller-cta-btn.btn-main:hover {
+            background: var(--black);
+            border-color: var(--black);
+            color: var(--white);
+        }
+
+        @media (max-width: 1199.98px) {
+            .private-seller-trust-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            .private-seller-features {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                row-gap: 18px;
+            }
+
+            .private-seller-feature:nth-child(3) {
+                border-left: 0;
+            }
+        }
+    </style>
+
+    <section class="private-seller-trust">
+        <div class="container-fluid px-3 px-xl-5">
+            <div class="private-seller-trust-row">
+                <div class="private-seller-features">
+                    <div class="private-seller-feature">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 2 4 5v6c0 5 3.400 9 8 11 4.600-2 8-6 8-11V5z"></path>
+                            <path d="m8 12 3 3 5-6"></path>
+                        </svg>
+                        <p>Safe &amp; Secure<br>Transactions</p>
+                    </div>
+
+                    <div class="private-seller-feature">
+                        <i class="fa-solid fa-users"></i>
+                        <p>Direct Contact<br>with Sellers</p>
+                    </div>
+
+                    <div class="private-seller-feature">
+                        <i class="fa-solid fa-handshake"></i>
+                        <p>Verified Sellers<br>(Recommended)</p>
+                    </div>
+
+                    <div class="private-seller-feature">
+                        <i class="fa-solid fa-headset"></i>
+                        <p>Support<br>Whenever You Need</p>
+                    </div>
+                </div>
+
+                <div class="private-seller-cta">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2019_Toyota_Corolla_Icon_Tech_VVT-i_Hybrid_1.8.jpg?width=800"
+                        alt="" class="private-seller-cta-img">
+                    <h2>Ready to Sell Your Vehicle?</h2>
+                    <a href="#" class="btn btn-main private-seller-cta-btn">List Your Car Now <i
+                            class="fa-solid fa-arrow-right ms-2"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer class="ft">
+        <div class="container-fluid px-3 px-xl-5">
+            <div class="ft-cta">
+                <h2>Want to sell your vehicle?</h2>
+                <a href="#" class="ft-btn">List Your Vehicle <i class="fa-solid fa-arrow-right ms-2"></i></a>
+            </div>
+        </div>
+
+        <div class="container-fluid px-3 px-xl-5 ft-grid">
+            <div class="ft-about">
+                <a href="#"><img src="./assets/logo.jpg" alt="MOTOR PAGE" class="ft-logo"></a>
+                <p>Your Complete Auto Solution –<br>Cars, Vans, Trucks, Accessories &amp; More.</p>
+                <div class="ft-social">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="ft-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+
+            <div class="ft-links">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="#">Cars</a></li>
+                    <li><a href="#">Vans</a></li>
+                    <li><a href="#">Trucks</a></li>
+                    <li><a href="#">Accessories</a></li>
+                    <li><a href="#">Parts</a></li>
+                    <li><a href="#">Private Seller</a></li>
+                </ul>
+            </div>
+
+            <div class="ft-links">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#">Car Service</a></li>
+                    <li><a href="#">Truck Service</a></li>
+                    <li><a href="#">Maintenance</a></li>
+                    <li><a href="#">Repair</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+            </div>
+
+            <div class="ft-contact">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li><i class="fa-solid fa-phone"></i><a href="tel:+919501170951">+91 9501170951</a></li>
+                    <li><i class="fa-solid fa-envelope"></i><a
+                            href="mailto:developer.jot@gmail.com">developer.jot@gmail.com</a></li>
+                    <li><i class="fa-solid fa-location-dot"></i>India</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="ft-mark" aria-hidden="true">MOTOR PAGE</div>
+
+        <div class="ft-bottom">
+            <div
+                class="container-fluid px-3 px-xl-5 d-flex flex-wrap justify-content-center justify-content-md-between gap-2">
+                <span>© 2026 MotorPage. All Rights Reserved.</span>
+                <div class="ft-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms &amp; Conditions</a>
+                    <a href="#">Shipping Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <nav class="dock" aria-label="Quick navigation">
+        <a href="index.html" aria-current="page"><i class="fa-solid fa-house"></i>Home</a>
+        <a href="shop.html" class="active"><i class="fa-solid fa-store"></i>Shop</a>
+        <a href="about.html"><i class="fa-solid fa-circle-info"></i>About</a>
+        <a href="contact.html"><i class="fa-solid fa-phone"></i>Contact</a>
+        <a href="account.html"><i class="fa-solid fa-user"></i>Account</a>
+    </nav>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+    <script src="./assets/script.js"></script>
+</body>
+
+</html>

@@ -592,3 +592,110 @@ a {
         background: linear-gradient(color-mix(in srgb, var(--black) 20%, transparent), var(--black));
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.br-section {
+    padding: 18px 0 24px;
+    background: var(--black);
+}
+
+.br-head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.br-title {
+    margin: 0;
+    font-size: clamp(18px, 1.8vw, 24px);
+    font-weight: 900;
+    font-style: italic;
+}
+
+.br-title span {
+    color: var(--red);
+}
+
+.br-rule {
+    flex: 1;
+    max-width: 280px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--red), transparent);
+}
+
+.br-slider {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.br-arrow {
+    flex: 0 0 36px;
+    height: 36px;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    color: var(--white);
+    font-size: 18px;
+}
+
+.br-arrow:hover {
+    background: var(--red);
+}
+
+.br-window {
+    flex: 1;
+    overflow: hidden;
+}
+
+.br-track {
+    display: flex;
+    width: max-content;
+    will-change: transform;
+}
+
+.br-item {
+    flex: 0 0 170px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-right: 1px solid #2e2e35;
+}
+
+.br-item img {
+    width: 52px;
+    height: 52px;
+    filter: invert(1);
+    /* turns the black logo white */
+}
+
+.br-item span {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+@media (max-width: 575.98px) {
+    .br-item {
+        flex-basis: 120px;
+    }
+}

@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motor Page | Premium Auto Marketplace</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="./assets/style.css">
+
+
+</head>
+
+<body>
+
+    <div class="topbar">
+        <div
+            class="container-fluid px-3 px-xl-5 d-flex flex-wrap justify-content-center justify-content-md-between gap-2">
+            <div class="d-flex flex-wrap gap-4">
+                <span><i class="fa-solid fa-truck-fast me-2"></i>Free Shipping All Over India</span>
+                <a href="tel:+919501170951" class="sep"><i class="fa-solid fa-phone me-2"></i>+91 9501170951</a>
+                <a href="mailto:developer.jot@gmail.com" class="sep d-none d-lg-inline"><i
+                        class="fa-solid fa-envelope me-2"></i>developer.jot@gmail.com</a>
+            </div>
+            <div class="social d-none d-md-block">Follow Us: <a href="#" aria-label="Facebook"><i
+                        class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i
+                        class="fa-brands fa-instagram"></i></a><a href="#" aria-label="YouTube"><i
+                        class="fa-brands fa-youtube"></i></a><a href="#" aria-label="WhatsApp"><i
+                        class="fa-brands fa-whatsapp"></i></a></div>
+        </div>
+    </div>
+
+    <header class="main-header sticky-top">
+        <nav class="navbar navbar-expand-xl navbar-dark p-0">
+            <div class="container-fluid px-3 px-xl-5">
+                <a class="navbar-brand logo" href="#"><img src="./assets/logo.jpg" alt="MOTOR PAGE"></a>
+
+                <div class="d-flex align-items-center gap-4 ms-auto order-xl-3">
+                    <a href="#" class="icon" aria-label="Account"><i class="fa-solid fa-user"></i></a>
+                    <!-- <a href="#" class="icon" aria-label="Cart"><i
+                            class="fa-solid fa-cart-shopping"></i><span>0</span></a> -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                        aria-controls="mainNav" aria-expanded="false" aria-label="Open menu"><i
+                            class="fa-solid fa-bars"></i></button>
+                </div>
+
+                <div class="collapse navbar-collapse order-xl-2" id="mainNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Cars</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item active" href="#">Sedan</a></li>
+                                <li><a class="dropdown-item" href="#">SUV</a></li>
+                                <li><a class="dropdown-item" href="#">Hatchback</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Vans</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Cargo vans</a></li>
+                                <li><a class="dropdown-item" href="#">Passenger vans</a></li>
+                                <li><a class="dropdown-item" href="#">Camper vans</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Accessories</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Interior</a></li>
+                                <li><a class="dropdown-item" href="#">Exterior</a></li>
+                                <li><a class="dropdown-item" href="#">Electronics</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Parts</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Engine</a></li>
+                                <li><a class="dropdown-item" href="#">Brakes</a></li>
+                                <li><a class="dropdown-item" href="#">Wheels and tyres</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Private Seller</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Sell your vehicle</a></li>
+                                <li><a class="dropdown-item" href="#">My listings</a></li>
+                                <li><a class="dropdown-item" href="#">Seller guide</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Services</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Car servicing</a></li>
+                                <li><a class="dropdown-item" href="#">Insurance</a></li>
+                                <li><a class="dropdown-item" href="#">Finance</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <form class="search my-2 my-xl-0 me-xl-4" role="search">
+                        <input type="search" placeholder="Search for products.." aria-label="Search for products">
+                        <button type="submit" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="hero" class="carousel slide carousel-fade">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#hero" data-bs-slide-to="0" class="active" aria-current="true"
+                aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#hero" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#hero" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="hero-slide">
+                    <img src="./assets/img/spare-parts/spare-parts-banner-1.png" class="hero-img"
+                        alt="Premium auto marketplace">
+                    <div class="container-fluid px-3 px-xl-5">
+                        <p class="tagline">Built to perform.</p>
+                        <h1 class="title">Auto <span>Spare Parts</span></h1>
+                        <p class="text">Keep Your Vehicle in Top Condition<br>with Quality Spare Parts!</p>
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="#" class="btn btn-main">Shop Now <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                            <a href="#" class="btn btn-line">Explore Categories</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="hero-slide">
+                    <img src="./assets/img/home/home-banner-2.png" class="hero-img" alt="Trusted cars and trucks">
+                    <div class="container-fluid px-3 px-xl-5">
+                        <p class="tagline">Stop with confidence.</p>
+                        <h2 class="title">Brakes and <span>Suspension</span></h2>
+                        <p class="text">Brake Discs, Pads, Shock Absorbers<br>and More for a Safer, Smoother Drive.</p>
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="#" class="btn btn-main">Shop Now <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                            <a href="#" class="btn btn-line">Explore Categories</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="hero-slide">
+                    <img src="./assets/img/home/home-banner-3.png" class="hero-img" alt="Genuine parts and accessories">
+                    <div class="container-fluid px-3 px-xl-5">
+                        <p class="tagline">Power every journey.</p>
+                        <h2 class="title">Engine and <span>Electrical</span></h2>
+                        <p class="text">Batteries, Filters, Spark Plugs,<br>Belts, Alternators and More.</p>
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="#" class="btn btn-main">Shop Now <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                            <a href="#" class="btn btn-line">Explore Categories</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- parts categories : style -->
+    <style>
+        .parts-cat {
+            padding: 12px 0;
+            background: var(--black);
+        }
+
+        .parts-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+
+        .parts-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 0;
+            font-size: clamp(18px, 1.8vw, 24px);
+            font-weight: 900;
+            font-style: italic;
+        }
+
+        .parts-title i {
+            color: var(--red);
+            font-size: 1.3em;
+        }
+
+        .parts-title span {
+            color: var(--red);
+        }
+
+        .parts-head .btn {
+            padding: 6px 16px;
+            font-size: 12px;
+            white-space: nowrap;
+        }
+
+        .parts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 6px;
+        }
+
+        .parts-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            padding: 6px;
+            border: 1px solid #2e2e35;
+            border-radius: 10px;
+            background: #121215;
+            font-size: 13px;
+            font-weight: 700;
+            line-height: 1.25;
+            text-align: center;
+            transition: border-color .2s;
+        }
+
+        .parts-card:hover {
+            border-color: var(--red);
+            color: var(--white);
+        }
+
+        .parts-card img {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        @media (min-width: 768px) {
+            .parts-grid {
+                grid-template-columns: repeat(5, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .parts-grid {
+                grid-template-columns: repeat(9, minmax(0, 1fr));
+            }
+        }
+    </style>
+
+    <!-- parts categories : html -->
+    <section class="parts-cat">
+        <div class="container-fluid px-3 px-xl-4">
+            <div class="parts-head">
+                <h2 class="parts-title"><i class="fa-solid fa-gear"></i>Parts <span>Categories</span></h2>
+                <a href="#" class="btn btn-main">Browse All Parts <i class="fa-solid fa-arrow-right ms-1"></i></a>
+            </div>
+
+            <div class="parts-grid">
+                <a href="#" class="parts-card">
+                    <img src="https://en.wikipedia.org/wiki/Special:FilePath/Engine_movingparts.jpg?width=300"
+                        alt="Engine parts">
+                    <span>Engine<br>Parts</span>
+                </a>
+                <a href="#" class="parts-card">
+                    <img src="https://en.wikipedia.org/wiki/Special:FilePath/Scheibenbremse(Kfz).JPG?width=300"
+                        alt="Brake parts">
+                    <span>Brake<br>Parts</span>
+                </a>
+                <a href="#" class="parts-card">
+                    <img src="https://en.wikipedia.org/wiki/Special:FilePath/Engine_oil_filter_cutaway.JPG?width=300"
+                        alt="Filter parts">
+                    <span>Filter<br>Parts</span>
+                </a>
+                <a href="#" class="parts-card">
+                    <img src="https://en.wikipedia.org/wiki/Special:FilePath/Photo-CarBattery.jpg?width=300"
+                        alt="Electrical parts">
+                    <span>Electrical<br>Parts</span>
+                </a>
+                <a href="#" class="parts-card">
+                    <img src="https://en.wikipedia.org/wiki/Special:FilePath/Back_axle_suspension_springs.jpg?width=300"
+                        alt="Suspension parts">
+                    <span>Suspension<br>Parts</span>
+                </a>
+                <a href="#" class="parts-card">
+                    <img src="https://en.wikipedia.org/wiki/Special:FilePath/Rack_and_pinion.png?width=300"
+                        alt="Steering parts">
+                    <span>Steering<br>Parts</span>
+                </a>
+                <a href="#" class="parts-card">
+                    <img src="https://en.wikipedia.org/wiki/Special:FilePath/Automobile_radiator.jpg?width=300"
+                        alt="Cooling parts">
+                    <span>Cooling<br>Parts</span>
+                </a>
+                <a href="#" class="parts-card">
+                    <img src="https://en.wikipedia.org/wiki/Special:FilePath/Gearbox_(Autocar_Handbook,_13th_ed,_1935).jpg?width=300"
+                        alt="Transmission parts">
+                    <span>Transmission<br>Parts</span>
+                </a>
+                <a href="#" class="parts-card">
+                    <img src="https://en.wikipedia.org/wiki/Special:FilePath/1951%20Talbot-Lago%20-%20headlight%20-%2015951952656%20(cropped).jpg?width=300"
+                        alt="Body parts">
+                    <span>Body<br>Parts</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- featured spare parts : style -->
+    <style>
+        .parts-featured {
+            padding: 8px 0 10px;
+            background: var(--black);
+        }
+
+        .parts-featured-title {
+            display: flex;
+            align-items: center;
+            gap: .3em;
+            margin-bottom: 8px;
+            font-size: clamp(20px, 2.25vw, 40px);
+            font-weight: 900;
+            font-style: italic;
+        }
+
+        .parts-featured-title span {
+            color: var(--red);
+        }
+
+        .parts-featured-title::after {
+            content: "";
+            width: 4.6em;
+            height: 2px;
+            margin-left: .3em;
+            background: linear-gradient(90deg, var(--red), transparent);
+        }
+
+        .parts-products {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 1.3vw;
+            row-gap: 12px;
+        }
+
+        .parts-product {
+            container-type: inline-size;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            border-radius: 10px;
+            background: var(--white);
+            color: #111;
+        }
+
+        .parts-product-img {
+            width: 100%;
+            height: 43cqw;
+            padding-top: 1.5cqw;
+            object-fit: contain;
+        }
+
+        .parts-wish {
+            position: absolute;
+            top: 3cqw;
+            right: 4cqw;
+            padding: 0;
+            border: 0;
+            background: none;
+            color: #111;
+            font-size: 7cqw;
+            line-height: 1;
+        }
+
+        .parts-wish[aria-pressed="true"] {
+            color: var(--red);
+        }
+
+        .parts-product-name {
+            margin: 1cqw 4.5cqw 2cqw;
+            font-size: 5.2cqw;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .parts-rating {
+            margin: 0 4.5cqw;
+            color: #ffb400;
+            font-size: 4.2cqw;
+        }
+
+        .parts-rating b {
+            margin-left: 1cqw;
+            color: #111;
+        }
+
+        .parts-rating span {
+            color: #666;
+        }
+
+        .parts-buy {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 2cqw;
+            margin-top: auto;
+            padding: 2cqw 4.5cqw 3cqw;
+            font-size: 5.4cqw;
+            line-height: 1.3;
+        }
+
+        .parts-buy del {
+            display: block;
+            color: #777;
+            font-size: 5cqw;
+        }
+
+        /* shape and colour come from .btn-main, same as the banner */
+        .parts-buy .btn {
+            padding: 8px 18px;
+            font-size: 13px;
+            white-space: nowrap;
+        }
+
+        /* keeps the white hover visible on a white card */
+        .parts-product .btn-main:hover {
+            border-color: var(--red);
+        }
+
+        @media (min-width: 576px) {
+            .parts-products {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .parts-products {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+            }
+        }
+    </style>
+
+    <!-- featured spare parts : html -->
+    <section class="parts-featured">
+        <div class="container-fluid px-3 px-xl-4">
+            <h2 class="parts-featured-title">Featured <span>Spare Parts</span></h2>
+
+            <div class="parts-products">
+                <article class="parts-product">
+                    <img src="https://en.wikipedia.org/wiki/Special:FilePath/Scheibenbremse(Kfz).JPG?width=600"
+                        class="parts-product-img" alt="Brake disc and pads">
+                    <button type="button" class="parts-wish" aria-label="Add to wishlist" aria-pressed="false"><i
+                            class="fa-regular fa-heart"></i></button>
+                    <h3 class="parts-product-name">Brake Disc &amp; Pads<br>(Front)</h3>
+                    <div class="parts-rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                        <b>4.8</b> <span>(120 reviews)</span>
+                    </div>
+                    <div class="parts-buy">
+                        <div><strong>UGX 350,000</strong><del>UGX 420,000</del></div>
+                        <a href="#" class="btn btn-main">Add to Cart <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </article>
+
+                <article class="parts-product">
+                    <img src="https://en.wikipedia.org/wiki/Special:FilePath/Engine_oil_filter_cutaway.JPG?width=600"
+                        class="parts-product-img" alt="Oil filter">
+                    <button type="button" class="parts-wish" aria-label="Add to wishlist" aria-pressed="false"><i
+                            class="fa-regular fa-heart"></i></button>
+                    <h3 class="parts-product-name">Oil Filter<br>(Universal)</h3>
+                    <div class="parts-rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star-half-stroke"></i>
+                        <b>4.7</b> <span>(98 reviews)</span>
+                    </div>
+                    <div class="parts-buy">
+                        <div><strong>UGX 45,000</strong><del>UGX 60,000</del></div>
+                        <a href="#" class="btn btn-main">Add to Cart <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </article>
+
+                <article class="parts-product">
+                    <img src="https://en.wikipedia.org/wiki/Special:FilePath/Sparkplug.jpg?width=600"
+                        class="parts-product-img" alt="Spark plugs">
+                    <button type="button" class="parts-wish" aria-label="Add to wishlist" aria-pressed="false"><i
+                            class="fa-regular fa-heart"></i></button>
+                    <h3 class="parts-product-name">Spark Plugs<br>(Set of 4)</h3>
+                    <div class="parts-rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                        <b>4.8</b> <span>(75 reviews)</span>
+                    </div>
+                    <div class="parts-buy">
+                        <div><strong>UGX 120,000</strong><del>UGX 150,000</del></div>
+                        <a href="#" class="btn btn-main">Add to Cart <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </article>
+
+                <article class="parts-product">
+                    <img src="https://en.wikipedia.org/wiki/Special:FilePath/Photo-CarBattery.jpg?width=600"
+                        class="parts-product-img" alt="Car battery">
+                    <button type="button" class="parts-wish" aria-label="Add to wishlist" aria-pressed="false"><i
+                            class="fa-regular fa-heart"></i></button>
+                    <h3 class="parts-product-name">Car Battery<br>(12V 70Ah)</h3>
+                    <div class="parts-rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star-half-stroke"></i>
+                        <b>4.7</b> <span>(110 reviews)</span>
+                    </div>
+                    <div class="parts-buy">
+                        <div><strong>UGX 420,000</strong><del>UGX 500,000</del></div>
+                        <a href="#" class="btn btn-main">Add to Cart <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.querySelectorAll('.parts-wish').forEach(function (button) {
+            button.addEventListener('click', function () {
+                var saved = button.getAttribute('aria-pressed') !== 'true';
+                button.setAttribute('aria-pressed', saved);
+                button.firstElementChild.classList.toggle('fa-solid', saved);
+                button.firstElementChild.classList.toggle('fa-regular', !saved);
+            });
+        });
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <section class="br-section">
+        <div class="container-fluid px-3 px-xl-4">
+            <div class="br-head">
+                <h2 class="br-title">Our Trusted <span>Brands</span></h2>
+                <div class="br-rule"></div>
+            </div>
+
+            <div class="br-slider">
+                <button type="button" class="br-arrow br-prev" aria-label="Previous brands"><i
+                        class="fa-solid fa-chevron-left"></i></button>
+
+                <div class="br-window">
+                    <div class="br-track">
+                        <a href="#" class="br-item"><img
+                                src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/ram.svg"
+                                alt=""><span>RAM</span></a>
+                        <a href="#" class="br-item"><img
+                                src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/ford.svg"
+                                alt=""><span>Ford</span></a>
+                        <a href="#" class="br-item"><img
+                                src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/toyota.svg"
+                                alt=""><span>Toyota</span></a>
+                        <a href="#" class="br-item"><img
+                                src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/chevrolet.svg"
+                                alt=""><span>Chevrolet</span></a>
+                        <a href="#" class="br-item"><img
+                                src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/bmw.svg"
+                                alt=""><span>BMW</span></a>
+                        <a href="#" class="br-item"><img
+                                src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/mercedes.svg"
+                                alt=""><span>Mercedes-Benz</span></a>
+                        <a href="#" class="br-item"><img
+                                src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/honda.svg"
+                                alt=""><span>Honda</span></a>
+                        <a href="#" class="br-item"><img
+                                src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/nissan.svg"
+                                alt=""><span>Nissan</span></a>
+                    </div>
+                </div>
+
+                <button type="button" class="br-arrow br-next" aria-label="Next brands"><i
+                        class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- parts perks bar : style -->
+    <style>
+        .parts-perks {
+            padding: 10px 0;
+            background: var(--black);
+        }
+
+        .parts-perks-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 16px;
+        }
+
+        .parts-perk {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 18px;
+            padding: 14px;
+            border: 1px solid #2e2e35;
+            border-radius: 10px;
+            background: #121215;
+            font-size: 13px;
+            font-weight: 500;
+            line-height: 1.35;
+        }
+
+        .parts-perk i {
+            font-size: 36px;
+        }
+
+        .parts-perk strong {
+            display: block;
+            font-size: 16px;
+        }
+
+        .parts-offer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 10px 24px;
+            border: 1px solid var(--red);
+            border-radius: 10px;
+            background: linear-gradient(105deg, #3a070a, #9d0f15 60%, #2a0507);
+        }
+
+        .parts-offer-title {
+            margin: 0 0 6px;
+            font-size: 21px;
+            font-weight: 900;
+            line-height: 1.1;
+        }
+
+        .parts-offer-title small {
+            display: block;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .parts-offer .btn {
+            padding: 5px 22px;
+            font-size: 12px;
+        }
+
+        .parts-offer-gift {
+            color: var(--red);
+            font-size: 60px;
+            filter: drop-shadow(0 4px 8px #000);
+        }
+
+        @media (min-width: 768px) {
+            .parts-perks-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .parts-perks-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.35fr);
+            }
+        }
+    </style>
+
+    <!-- parts perks bar : html -->
+    <section class="parts-perks">
+        <div class="container-fluid px-3 px-xl-4">
+            <div class="parts-perks-grid">
+                <div class="parts-perk">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <div><strong>Genuine Parts</strong>100% Authentic</div>
+                </div>
+                <div class="parts-perk">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <div><strong>Fast Delivery</strong>Across Uganda</div>
+                </div>
+                <div class="parts-perk">
+                    <i class="fa-solid fa-headset"></i>
+                    <div><strong>Expert Support</strong>Always Here</div>
+                </div>
+                <div class="parts-offer">
+                    <div>
+                        <h2 class="parts-offer-title">Get 10% OFF <small>on Your First Order</small></h2>
+                        <a href="#" class="btn btn-main">Shop Now <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                    <i class="fa-solid fa-gift parts-offer-gift"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer class="ft">
+        <div class="container-fluid px-3 px-xl-5">
+            <div class="ft-cta">
+                <h2>Want to sell your vehicle?</h2>
+                <a href="#" class="ft-btn">List Your Vehicle <i class="fa-solid fa-arrow-right ms-2"></i></a>
+            </div>
+        </div>
+
+        <div class="container-fluid px-3 px-xl-5 ft-grid">
+            <div class="ft-about">
+                <a href="#"><img src="./assets/logo.jpg" alt="MOTOR PAGE" class="ft-logo"></a>
+                <p>Your Complete Auto Solution –<br>Cars, Vans, Trucks, Accessories &amp; More.</p>
+                <div class="ft-social">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="ft-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+
+            <div class="ft-links">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="#">Cars</a></li>
+                    <li><a href="#">Vans</a></li>
+                    <li><a href="#">Trucks</a></li>
+                    <li><a href="#">Accessories</a></li>
+                    <li><a href="#">Parts</a></li>
+                    <li><a href="#">Private Seller</a></li>
+                </ul>
+            </div>
+
+            <div class="ft-links">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#">Car Service</a></li>
+                    <li><a href="#">Truck Service</a></li>
+                    <li><a href="#">Maintenance</a></li>
+                    <li><a href="#">Repair</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+            </div>
+
+            <div class="ft-contact">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li><i class="fa-solid fa-phone"></i><a href="tel:+919501170951">+91 9501170951</a></li>
+                    <li><i class="fa-solid fa-envelope"></i><a
+                            href="mailto:developer.jot@gmail.com">developer.jot@gmail.com</a></li>
+                    <li><i class="fa-solid fa-location-dot"></i>India</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="ft-mark" aria-hidden="true">MOTOR PAGE</div>
+
+        <div class="ft-bottom">
+            <div
+                class="container-fluid px-3 px-xl-5 d-flex flex-wrap justify-content-center justify-content-md-between gap-2">
+                <span>© 2026 MotorPage. All Rights Reserved.</span>
+                <div class="ft-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms &amp; Conditions</a>
+                    <a href="#">Shipping Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <nav class="dock" aria-label="Quick navigation">
+        <a href="index.html" aria-current="page"><i class="fa-solid fa-house"></i>Home</a>
+        <a href="shop.html" class="active"><i class="fa-solid fa-store"></i>Shop</a>
+        <a href="about.html"><i class="fa-solid fa-circle-info"></i>About</a>
+        <a href="contact.html"><i class="fa-solid fa-phone"></i>Contact</a>
+        <a href="account.html"><i class="fa-solid fa-user"></i>Account</a>
+    </nav>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+    <script src="./assets/script.js"></script>
+</body>
+
+</html>

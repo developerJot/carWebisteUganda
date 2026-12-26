@@ -406,8 +406,18 @@
     <!-- featured service centers : style -->
     <style>
         .car-service-featured {
-            padding: 18px 0 28px;
+            padding: 10px 0 16px;
             background: var(--black);
+        }
+
+        .car-service-featured .car-service-head {
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+
+        .car-service-featured .car-service-heading {
+            padding-left: 0;
+            border-left: 0;
         }
 
         .car-service-star {
@@ -420,10 +430,15 @@
             white-space: nowrap;
         }
 
+        .car-service-featured .car-service-all {
+            padding: 7px 18px;
+            font-size: 13px;
+        }
+
         .car-service-centers {
             display: grid;
             grid-template-columns: minmax(0, 1fr);
-            gap: 14px;
+            gap: 12px;
         }
 
         .car-service-center {
@@ -431,9 +446,10 @@
             display: flex;
             flex-direction: column;
             overflow: hidden;
-            border: 1px solid #2e2e35;
-            border-radius: 12px;
-            background: var(--dark);
+            border: 2px solid var(--white);
+            border-radius: 10px;
+            background: var(--white);
+            color: #111;
             transition: border-color .2s;
         }
 
@@ -443,17 +459,19 @@
 
         .car-service-photo {
             width: 100%;
-            aspect-ratio: 2 / 1;
+            aspect-ratio: 3 / 1;
             object-fit: cover;
+            border-radius: 7px 7px 0 0;
         }
 
         .car-service-verified {
             position: absolute;
-            top: 8px;
-            right: 8px;
-            padding: 4px 10px;
+            top: 5px;
+            right: 5px;
+            padding: 3px 9px;
             border-radius: 6px;
             background: #12873d;
+            color: var(--white);
             font-size: 12px;
             font-weight: 700;
         }
@@ -462,40 +480,39 @@
             display: flex;
             flex-direction: column;
             flex: 1;
-            gap: 8px;
-            padding: 12px;
-            font-size: 13px;
+            gap: 3px;
+            padding: 6px 8px 4px;
+            font-size: 12px;
         }
 
         .car-service-center-name {
             margin: 0;
-            font-size: 16px;
+            font-size: 15px;
             font-weight: 700;
         }
 
         .car-service-rating {
             color: #ffb400;
-        }
-
-        .car-service-rating span {
-            color: var(--grey);
+            font-size: 13px;
         }
 
         .car-service-rating b {
-            margin-left: 4px;
-            color: var(--white);
+            margin-left: 5px;
+            color: #111;
+        }
+
+        .car-service-rating span {
+            color: #555;
         }
 
         .car-service-tags {
             display: flex;
             flex-wrap: wrap;
-            gap: 4px 12px;
-            color: var(--grey);
+            gap: 2px 8px;
         }
 
         .car-service-tags i {
-            margin-right: 4px;
-            color: var(--red);
+            margin-right: 3px;
         }
 
         .car-service-foot {
@@ -503,15 +520,26 @@
             flex-wrap: wrap;
             align-items: center;
             justify-content: space-between;
-            gap: 8px;
+            gap: 6px;
             margin-top: auto;
-            padding-top: 10px;
-            border-top: 1px solid #2e2e35;
+            padding-top: 5px;
+            font-weight: 700;
+        }
+
+        .car-service-foot a:not(.btn) {
+            color: #111;
         }
 
         .car-service-foot .btn {
-            padding: 7px 14px;
+            padding: 5px 10px;
+            border-radius: 7px;
             font-size: 12px;
+        }
+
+        .car-service-foot .btn:hover {
+            background: #111;
+            border-color: #111;
+            color: var(--white);
         }
 
         @media (min-width: 768px) {
@@ -538,7 +566,6 @@
     </style>
 
     <!-- featured service centers : html -->
-    <!-- featured service centers : html -->
     <section class="car-service-featured">
         <div class="container-fluid px-3 px-xl-4">
             <div class="car-service-head">
@@ -551,8 +578,8 @@
 
             <div class="car-service-centers">
                 <article class="car-service-center">
-                    <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600&q=70&auto=format&fit=crop"
-                        onerror="this.onerror=null;this.src='https://loremflickr.com/600/300/car,garage?lock=1'"
+                    <img src="./assets/img/service/autotech.jpg"
+                        onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600&q=70&auto=format&fit=crop'"
                         class="car-service-photo" alt="AutoTech Service Centre">
                     <span class="car-service-verified"><i class="fa-solid fa-circle-check me-1"></i>Verified</span>
                     <div class="car-service-body">
@@ -560,7 +587,7 @@
                         <div class="car-service-rating">
                             <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
                                 class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                class="fa-solid fa-star-half-stroke"></i>
+                                class="fa-solid fa-star"></i>
                             <b>4.8</b> <span>(125 reviews)</span>
                         </div>
                         <div><i class="fa-solid fa-location-dot me-2"></i>Kampala</div>
@@ -577,8 +604,8 @@
                 </article>
 
                 <article class="car-service-center">
-                    <img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=600&q=70&auto=format&fit=crop"
-                        onerror="this.onerror=null;this.src='https://loremflickr.com/600/300/car,workshop?lock=2'"
+                    <img src="./assets/img/service/speedy-motors.jpg"
+                        onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=600&q=70&auto=format&fit=crop'"
                         class="car-service-photo" alt="Speedy Motors Garage">
                     <span class="car-service-verified"><i class="fa-solid fa-circle-check me-1"></i>Verified</span>
                     <div class="car-service-body">
@@ -603,8 +630,8 @@
                 </article>
 
                 <article class="car-service-center">
-                    <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=600&q=70&auto=format&fit=crop"
-                        onerror="this.onerror=null;this.src='https://loremflickr.com/600/300/car,mechanic?lock=3'"
+                    <img src="./assets/img/service/kampala-auto-care.jpg"
+                        onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=600&q=70&auto=format&fit=crop'"
                         class="car-service-photo" alt="Kampala Auto Care">
                     <span class="car-service-verified"><i class="fa-solid fa-circle-check me-1"></i>Verified</span>
                     <div class="car-service-body">
@@ -629,8 +656,9 @@
                 </article>
 
                 <article class="car-service-center">
-                    <img src="https://loremflickr.com/600/300/car,service?lock=4" class="car-service-photo"
-                        alt="Jinja Car Service Centre">
+                    <img src="./assets/img/service/jinja-car-service.jpg"
+                        onerror="this.onerror=null;this.src='https://loremflickr.com/600/300/car,service?lock=4'"
+                        class="car-service-photo" alt="Jinja Car Service Centre">
                     <span class="car-service-verified"><i class="fa-solid fa-circle-check me-1"></i>Verified</span>
                     <div class="car-service-body">
                         <h3 class="car-service-center-name">Jinja Car Service Centre</h3>
