@@ -74,3 +74,87 @@ $(function () {
 
     requestAnimationFrame(move);
 })();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(function () {
+    const singleCarPageMain = document.querySelector('.single-car-page-main');
+    const singleCarPageThumbs = document.querySelector('.single-car-page-thumbs');
+    const singleCarPageItems = document.querySelectorAll('.single-car-page-thumb');
+    let singleCarPageIndex = 0;
+
+    // download every image in advance
+    const singleCarPagePreload = Array.from(singleCarPageItems).map(function (item) {
+        const singleCarPageImage = new Image();
+        singleCarPageImage.src = item.querySelector('img').src;
+        return singleCarPageImage;
+    });
+
+    function singleCarPageShow(index) {
+        singleCarPageIndex = (index + singleCarPageItems.length) % singleCarPageItems.length;
+        const singleCarPageCurrent = singleCarPageItems[singleCarPageIndex];
+        const singleCarPageSrc = singleCarPagePreload[singleCarPageIndex].src;
+
+        singleCarPageItems.forEach(function (item) {
+            item.classList.toggle('single-car-page-active', item === singleCarPageCurrent);
+        });
+
+        if (singleCarPageMain.src !== singleCarPageSrc) {
+            singleCarPageMain.style.opacity = '0.4';
+            singleCarPageMain.onload = singleCarPageMain.onerror = function () {
+                singleCarPageMain.style.opacity = '1';
+            };
+            singleCarPageMain.src = singleCarPageSrc;
+        }
+
+        singleCarPageThumbs.scrollTo({
+            left: singleCarPageCurrent.offsetLeft - singleCarPageThumbs.offsetLeft, behavior:
+                'smooth'
+        });
+    }
+
+    singleCarPageItems.forEach(function (item, i) {
+        item.addEventListener('click', function () { singleCarPageShow(i); });
+    });
+
+    document.querySelectorAll('.single-car-page-arrow').forEach(function (arrow) {
+        arrow.addEventListener('click', function () {
+            singleCarPageShow(singleCarPageIndex + Number(arrow.dataset.step));
+        });
+    });
+})();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

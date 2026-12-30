@@ -699,3 +699,388 @@ a {
         flex-basis: 120px;
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* single car product page */
+
+.single-car-page-section {
+    padding: 28px 0;
+}
+
+.single-car-page-wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+}
+
+.single-car-page-main {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 1px solid #2e2e35;
+}
+
+.single-car-page-scroller {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.single-car-page-thumbs {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    gap: 10px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.single-car-page-thumb {
+    flex: 0 0 96px;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    overflow: hidden;
+    background: none;
+}
+
+.single-car-page-thumb img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.single-car-page-thumb.single-car-page-active {
+    border-color: var(--red);
+}
+
+.single-car-page-arrow {
+    flex: 0 0 34px;
+    height: 34px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--dark);
+    color: var(--white);
+}
+
+.single-car-page-arrow:hover {
+    background: var(--red);
+}
+
+.single-car-page-title {
+    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 900;
+    font-style: italic;
+}
+
+.single-car-page-price {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--red);
+}
+
+.single-car-page-text {
+    color: var(--grey);
+}
+
+.single-car-page-specs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 18px 0;
+}
+
+.single-car-page-spec {
+    padding: 12px;
+    background: var(--dark);
+    border-radius: 10px;
+}
+
+.single-car-page-spec small {
+    display: block;
+    color: var(--grey);
+}
+
+.single-car-page-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.single-car-page-heading {
+    font-weight: 900;
+    font-style: italic;
+    margin: 36px 0 16px;
+}
+
+.single-car-page-more {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.single-car-page-card {
+    display: block;
+    overflow: hidden;
+    background: var(--dark);
+    border: 1px solid #2e2e35;
+    border-radius: 12px;
+}
+
+.single-car-page-card:hover {
+    border-color: var(--red);
+    color: var(--white);
+}
+
+.single-car-page-card img {
+    width: 100%;
+    aspect-ratio: 8 / 5;
+    object-fit: cover;
+}
+
+.single-car-page-card div {
+    padding: 12px;
+    font-weight: 700;
+}
+
+.single-car-page-card span {
+    display: block;
+    color: var(--red);
+}
+
+@media (min-width: 992px) {
+    .single-car-page-wrap {
+        grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    }
+
+    .single-car-page-more {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+
+
+
+
+
+
+
+<style>.acc-page {
+    padding: 28px 0
+}
+
+.acc-page-wrap,
+.acc-page-gallery {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px
+}
+
+.acc-page-gallery {
+    gap: 10px;
+    align-content: start
+}
+
+.acc-page-stage {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    border: 1px solid #2e2e35;
+    cursor: zoom-in
+}
+
+.acc-page-stage img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    transition: transform .2s
+}
+
+.acc-page-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 1;
+    background: var(--red);
+    padding: 5px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700
+}
+
+.acc-page-thumbs {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto
+}
+
+.acc-page-thumbs button {
+    flex: 0 0 76px;
+    height: 76px;
+    padding: 0;
+    background: none;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    overflow: hidden
+}
+
+.acc-page-thumbs button.on {
+    border-color: var(--red)
+}
+
+.acc-page-thumbs img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.acc-page h1 {
+    font-weight: 900;
+    font-style: italic;
+    font-size: clamp(28px, 3vw, 42px)
+}
+
+.acc-page-price {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--red)
+}
+
+.acc-page-muted {
+    color: var(--grey)
+}
+
+.acc-page-box {
+    background: var(--dark);
+    border-radius: 16px;
+    padding: 18px;
+    margin: 18px 0
+}
+
+.acc-page select {
+    background: var(--black);
+    color: var(--white);
+    border: 1px solid #3a3a42;
+    border-radius: 10px;
+    padding: 10px;
+    flex: 1;
+    min-width: 130px
+}
+
+.acc-page-qty {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    border: 1px solid #3a3a42;
+    border-radius: 30px;
+    padding: 5px
+}
+
+.acc-page-qty button {
+    width: 34px;
+    height: 34px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--black);
+    color: var(--white)
+}
+
+.acc-page-perks {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    text-align: center;
+    font-size: 12px
+}
+
+.acc-page-perks i {
+    display: block;
+    font-size: 22px;
+    color: var(--red);
+    margin-bottom: 6px
+}
+
+.acc-page .nav-tabs {
+    margin-top: 40px;
+    border-color: #2e2e35
+}
+
+.acc-page .nav-link {
+    color: var(--grey);
+    border: 0;
+    font-weight: 700
+}
+
+.acc-page .nav-link.active {
+    background: none;
+    color: var(--white);
+    border-bottom: 3px solid var(--red)
+}
+
+.acc-page-bundle {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px
+}
+
+.acc-page-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--black);
+    border: 1px solid #2e2e35;
+    border-radius: 12px;
+    padding: 10px;
+    cursor: pointer
+}
+
+.acc-page-item img {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 8px
+}
+
+.acc-page input[type=checkbox] {
+    accent-color: var(--red);
+    width: 18px;
+    height: 18px
+}
+
+@media(min-width:768px) {
+    .acc-page-gallery {
+        grid-template-columns: 76px minmax(0, 1fr)
+    }
+
+    .acc-page-thumbs {
+        flex-direction: column;
+        order: -1
+    }
+
+    .acc-page-thumbs button {
+        flex-basis: auto
+    }
+}
+
+@media(min-width:992px) {
+    .acc-page-wrap {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px
+    }
+}
